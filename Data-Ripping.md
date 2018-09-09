@@ -11,10 +11,10 @@ Extracting assets from the game is done with a family of tools called 'Split'. T
 - Start working by opening up /SA Tools/ProjectManager/ProjectManager.exe
 - Click the 'Manual Split Tools' button (pictured below)
 
-![Project Manager Buttons](https://github.com/sonicretro/sa_tools.wiki.git/images/project_manager_split_tools.png)
+![Project Manager Buttons](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/project_manager_split_tools.png)
 - You will be greeted by the UI below:
 
-![Split window](https://github.com/sonicretro/sa_tools.wiki.git/images/project_manager_split_window.png)
+![Split window](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/project_manager_split_window.png)
 - The drop-down marked in blue is for selecting which file of the data source. The following options are valid:
    - bin || dll (This is a binary file like Sonic.exe, 1st-read.bin, or CHRMODELS.dll)
    - MDL (This is a Sonic Adventure 2 model file)
