@@ -18,12 +18,12 @@ For reference, the project's source data will be saved to /game_path/Projects/pr
 When the project is done being created, you will be greeted by the Project Actions screen. Here you can select a tool to modify the project with, or build the project.
 
 ### Tools:
-- SADXLVL2 is for modifying game stages. You can modify or generate completely new:
- - level geometry
- - SET (object) layouts
- - CAM (camera) layouts
- - MI (Mission) layouts
- - Splines
+- [SADXLVL2](https://github.com/sonicretro/sa_tools/wiki/SADXLVL2) is for modifying game stages. You can modify or generate completely new:
+  - level geometry
+  - SET (object) layouts
+  - CAM (camera) layouts
+  - MI (Mission) layouts
+  - Splines
 - SADXTweaker2 is for modifying various game-data. You can change:
- - (make a complete article for sadtweaker 2)
-- SAMDL is for replacing and editing properties of in-game models. It will soon have features geared specifically towards character mods.
+  - (make a complete article for sadxtweaker 2)
+- [SAMDL](https://github.com/sonicretro/sa_tools/wiki/SAMDL) is for replacing and editing in-game models. It will soon have features geared specifically towards character mods.
