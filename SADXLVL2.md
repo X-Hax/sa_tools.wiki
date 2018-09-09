@@ -15,8 +15,10 @@ The default controls for the viewport are as follows:
 - F: Zoom to selected object
 - X: Change Camera mode
 
-_These controls are customizable. You will find the customization option here:
+_These controls are customizable. You will find the customization option here:_
+
 ![](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/sadxlvl2_editor_customization_location.png)
+
 _See the [Customizing Editor Controls](https://github.com/sonicretro/sa_tools/wiki/Customizing-Editor-Controls) page for more info._
 
 ### Scene Graph
