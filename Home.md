@@ -16,6 +16,8 @@ Character Mod (SA2):
 - SA2 Character modding overview (create this)
 - [SAMDL Overview](https://github.com/sonicretro/sa_tools/wiki/SAMDL)
 
+Simple Level Inspection, Exporting, etc:
+- [SALVL Overview](https://github.com/sonicretro/sa_tools/wiki/SALVL)
 
 ***
 Non modding workflows:
