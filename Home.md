@@ -14,6 +14,7 @@ Character Mod (SADX):
 
 Character Mod (SA2):
 - SA2 Character modding overview (create this)
+- - [Video SA2 Character Modding Guide](https://www.youtube.com/watch?v=cjyFdoDES90)
 - [SAMDL Overview](https://github.com/sonicretro/sa_tools/wiki/SAMDL)
 
 Simple Level Inspection, Exporting, etc:
