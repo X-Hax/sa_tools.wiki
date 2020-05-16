@@ -46,8 +46,8 @@ Once your file has been exported, the output folder will contain the model file 
 Below you can find links to guides that contain locations to the character models.
 
 **SADX**\
-##### Most Character models are found in the CHRMODELS/___[CHARACTER]_OBJECTS folders. 
-[Character Models](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/CHRMODELS.DLL)
+**Most Character models are found in the CHRMODELS/___[CHARACTER]_OBJECTS folders.** \
+[Character Models](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/CHRMODELS.DLL)\
 _The above list is unfortunately very incomplete._
 
 **SA2PC**\
