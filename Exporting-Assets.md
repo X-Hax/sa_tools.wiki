@@ -33,13 +33,13 @@ For ripping characters, we will be using the tool known as SAMDL. You can find t
 
 ![a model program for sanic](https://i.gyazo.com/30124389f919c3ecc07a0ee167fc805b.jpg)
 
-Once you have opened the model you wish to export, press File>Load Textures, navigate to and select the correct texture archive for your model. To export your model, press File>Export>Assimp. This will export your model to one of three formats (OBJ, DAE, or FBX).
+Once you have opened the model you wish to export, press File>Load Textures, navigate to and select the correct texture archive for your model. To export your model, press File>Export>Assimp. This will export your model to one of three formats (DAE or FBX).
 
 ![a model program for sanic with export options](https://i.gyazo.com/5b439096f4f57fbe824c613f06117138.jpg)
 
 Once the prompt to save is open, navigate to where you wish to export your model. Be sure, when you are saving, to specify the file extension when naming your file. The Assimp support defaults to DAE export, so you have to specify the file extension to change the exported file type.
 
-**Example: sonic.dae / sonic.fbx / sonic.obj**
+**Example: sonic.dae / sonic.fbx **
 
 Once your file has been exported, the output folder will contain the model file and the textures (in PNG format). Both DAE and FBX exports support object parenting and rigs (when applicable).
 
