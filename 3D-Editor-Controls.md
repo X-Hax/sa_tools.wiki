@@ -14,7 +14,7 @@ This page lists default camera controls for 3D editors in SA Tools, as well as i
 
 **Zoom to Target**. Press `Z` to zoom the camera onto the selected object.
 
-**Changing Camera Speed**. Press `Numpad +` and `Numpad -` to increase or decrease camera speed. Press `Numpad 5` to reset camera speed to default.
+**Change Camera Speed**. Press `Numpad +` and `Numpad -` to increase or decrease camera speed. Press `Numpad 5` to reset camera speed to default.
 
 **Reset Camera Position**. Press `E` to set camera position to X 0, Y 0, Z 0.
 
