@@ -4,7 +4,7 @@ This page lists default camera controls for 3D editors in SA Tools, as well as i
 
 **Camera Look**. Hold the `Middle Mouse Button` and move the mouse cursor to look around (camera pan/rotation). 
 
-**Camera Move**. Hold `Shift` and move the mouse cursor to move camera position. 
+**Camera Move**. Hold `Shift + Middle Mouse Button` and move the mouse cursor to move camera position. 
 
 **Camera Zoom**. Hold `CTRL + Middle Mouse Button` and move the mouse cursor vertically to zoom in and out.
 
