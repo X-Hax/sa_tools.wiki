@@ -29,12 +29,12 @@ This page lists default camera controls for 3D editors in SA Tools, as well as i
 For a complete list of actions and hotkeys, open Editor Preferences and click the Control Options tab.
 
 
-## Configuring controls
+## Configuring Controls
 
 You can customize all actions that have configurable hotkeys. Each action can have a main key, an alternative key and a modifier. If a modifier doesn't exist, the action will trigger when you press the main key or the alternative key. If a modifier exists, the action will only trigger when both the modifier and the main or alternative key are pressed. To change keys, select the action you want to modify, click on the field for the key you would like to change and press the key you want to assign.
 ![image](https://user-images.githubusercontent.com/23312549/107621390-84dffd00-6c99-11eb-9a84-643875ea618b.png)
 
-## Camera Modifier setting
+## Camera Modifier Setting
 
 Older versions of 3D editors in SA Tools used a "tethered" control scheme, where all camera controls required a "main" camera key to be held. To use this scheme, select the "main" camera action for the Camera Modifier setting, and then set the "main" key as the modifier for other camera actions. For example, if you want Zoom and Look actions to depend on the key used for the Move action, set the Camera Move key as the modifier for Camera Zoom and Camera Look, and set Camera Modifier to Move.
 
