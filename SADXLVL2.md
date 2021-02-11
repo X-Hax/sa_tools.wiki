@@ -26,4 +26,4 @@ The model library (highlighted in red) is a [palette](https://en.wikipedia.org/w
 SADXLVL2 uses a feature called a Transform Handle for manipulating the selected stage objects. The transform handle resides in the 3D viewport and is directly manipulated by the mouse, using a click and drag action.
 
 The following menu buttons alter the behavior of the transform handle
-![](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/SADXLVL2_transform_tools.png)
+![Transform Tools](https://user-images.githubusercontent.com/23312549/107671538-46693300-6cd7-11eb-9497-37615b174eb2.png)
