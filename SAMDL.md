@@ -7,19 +7,9 @@ SAMDL is the model editor in SA Tools. It lets you view and edit hierarchical mo
 ### 3D Viewport
 The *3D Viewport* (highlighted in magenta) is the primary window into the scene. You can use it to fly around and view the stage from various angles, select move and rotate objects within the scene, and various other tasks.
 
-### Navigating the Viewport
-The default controls for the viewport are as follows:
-- Hold Middle Mouse Button + mouse motion: Move the viewport
-- Hold Middle Mouse Button + Alt + mouse motion: Rotate the viewport
-- Hold Middle Mouse Button + Ctrl + mouse motion: Zoom the viewport
-- F: Zoom to selected object
-- X: Change Camera mode
 
-_These controls are customizable. You will find the customization option here:_
+See [3D Editor Controls](https://github.com/sonicretro/sa_tools/wiki/3D-Editor-Controls) for default camera controls.
 
-![](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/sadxlvl2_editor_customization_location.png)
-
-_See the [Customizing Editor Controls](https://github.com/sonicretro/sa_tools/wiki/Customizing-Editor-Controls) page for more info._
 
 ### Model Graph
 The Model graph (highlighted in Cyan) shows a list of everything inside of the model that can be edited, with the parent/child relationships intact. Child objects will inherit the pose (position, orientation, and scale) of their parent objects. You can select objects here and it will function in exactly the same way as if you had clicked it inside of the Viewport.
