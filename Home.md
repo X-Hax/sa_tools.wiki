@@ -3,6 +3,7 @@ Welcome to the sa_tools wiki! This page is still heavily work in progress
 An index of the pages, sorted by workflow:
 
 All Modding:
+- [System Requirements](https://github.com/sonicretro/sa_tools/wiki/System-Requirements)
 - [Starting a new Mod Project](https://github.com/sonicretro/sa_tools/wiki/Starting-a-new-Mod-Project)
 
 Level Design:
