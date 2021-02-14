@@ -21,6 +21,10 @@ Character Mod (SA2):
 Simple Level Inspection, Exporting, etc:
 - [SALVL Overview](SALVL)
 
+Miscellaneous info:
+- [Working with Binary Files](https://github.com/sonicretro/sa_tools/wiki/Working-with-Binary-Files)
+- [Using Command Line Tools](https://github.com/sonicretro/sa_tools/wiki/Using-Command-Line-Tools)
+
 ***
 Non modding workflows:
 - [Manual Data / Asset Ripping](Data-Ripping)
