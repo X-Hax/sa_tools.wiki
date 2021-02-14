@@ -31,5 +31,11 @@ To learn how to use a specific tool, run it without command line arguments.
 ![ObjScan example](https://user-images.githubusercontent.com/23312549/107878787-368c6180-6f18-11eb-87df-40be3f53b01c.png)
 
 
-Example usage: scanning SA1 STG01.PRS for levels and models using the Object Scanner. Type `objscan SA1 STG01.PRS C900000 all` and press Enter. Note: the file STG01.PRS must exist in the folder you're running the command in (`D:\test` in this example).
+Example: Scanning SA1 STG01.PRS for levels and models using the Object Scanner. Type the following in the command prompt and press Enter:
+
+
+ `objscan SA1 STG01.PRS C900000 all`
+
+Note: the file STG01.PRS must exist in the folder you're running the command in (`D:\test` in this example).
+
 ![ObjScan example 2](https://user-images.githubusercontent.com/23312549/107878816-69cef080-6f18-11eb-8832-b8d721c2f966.png)
