@@ -1,3 +1,6 @@
+# 3D Editor Controls
+
+
 This page lists default camera controls for 3D editors in SA Tools, as well as instructions on how to change them.
 
 ## Basic Camera Movement
