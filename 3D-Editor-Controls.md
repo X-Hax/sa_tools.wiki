@@ -59,10 +59,10 @@ The text below was copied as-is from the previous version of this page.
 For those who want to contribute code to the toolkit, especially those who want to use the keybinding system in new editors or update the existing editors, we will now cover the input system from a technical implementation perspective.
 
 ### Action Mapping List
-[ActionMappingList](https://github.com/sonicretro/sa_tools/blob/master/SAEditorCommon/UI/ActionMappingList.cs) is responsible for storing a list of action to input mappings. In addition to being able to instantiate an empty new list and construct an arbitrary one via the ActionKeyMappings<> List, it can serialize and deserialize action mappinngs to disk.
+[ActionMappingList](https://github.com/sonicretro/sa_tools/blob/master/SAEditorCommon/UI/ActionMappingList.cs) is responsible for storing a list of action to input mappings. In addition to being able to instantiate an empty new list and construct an arbitrary one via the `ActionKeyMappings<> List`, it can serialize and deserialize action mappings to disk.
 
 ### Action Input Collector
 The [ActionInputCollector](https://github.com/sonicretro/sa_tools/blob/master/SAEditorCommon/UI/ActionInputCollector.cs) is an event-emitting system that you can subscribe to whenever you'd like to know when actions have changed state. To be notified when an Action has either started or released, subscribe to the OnActionStart and OnActionRelease events respectively.
 
-#### Driving The Input Collector
+### Driving The Input Collector
 Due to architectural limitations, the input collection does not automatically hook into the editor inputs. Therefore you will need to feed the input collector yourself. To do so, call the **KeyDown** and **KeyUp** methods whenever you'd like to register a key press or clear event.
