@@ -1,3 +1,7 @@
+# Notice
+
+**SALVL is no longer in development. All its functionality is now available in [SADXLVL2](https://github.com/sonicretro/sa_tools/wiki/SADXLVL2).**
+
 # SALVL Overview
 SALVL is a very simple level viewer. It can be used to load, view, inspect, and export stages from:
 - Sonic Adventure (Dreamcast)
