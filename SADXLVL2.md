@@ -1,5 +1,5 @@
 # SADXLVL2
-SADXLVL2 is the editor for SADXPC (2004) stage layouts.
+SADXLVL2 is a level editor for Sonic Adventure games.
 
 ## Navigating the Editor
 ![SADXLVL2 overview](https://user-images.githubusercontent.com/23312549/107664681-05b9eb80-6cd0-11eb-822e-4cc43d17f940.jpg)
