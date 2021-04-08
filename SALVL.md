@@ -1,7 +1,7 @@
 SALVL (formerly SADXLVL2) is a level editor for Sonic Adventure games. It is mainly meant for editing SADX PC (2004) level layouts but it also has limited support for other games.
 
 ## Navigating the Editor
-![SADXLVL2 overview](https://user-images.githubusercontent.com/23312549/107664681-05b9eb80-6cd0-11eb-822e-4cc43d17f940.jpg)
+![SALVLoverview](https://user-images.githubusercontent.com/23312549/107664681-05b9eb80-6cd0-11eb-822e-4cc43d17f940.jpg)
 
 ### 3D Viewport
 The *3D Viewport* (highlighted in yellow) is the primary window into the scene. You can use it to fly around and view the stage from various angles, select move and rotate objects within the scene, and various other tasks.
@@ -22,7 +22,7 @@ The character select behaves exactly like you expect it would. Click on a charac
 The model library (highlighted in red) is a [palette](https://en.wikipedia.org/wiki/Palette_window) that contains a series of 3d models, stored in memory until you decide to add them to the stage. You can add a model from the model library to the stage by clicking on it and dragging the icon into the 3d viewport. You can import external 3d model files (obj and sa1mdl formats supported) into the Model Library by using the File->Import->To Model Library menu option.
 
 ### Transform Handle Tools
-SADXLVL2 uses a feature called a Transform Handle for manipulating the selected stage objects. The transform handle resides in the 3D viewport and is directly manipulated by the mouse, using a click and drag action.
+SALVL uses a feature called a Transform Handle for manipulating the selected stage objects. The transform handle resides in the 3D viewport and is directly manipulated by the mouse, using a click and drag action.
 
 The following menu buttons alter the behavior of the transform handle
 ![Transform Tools](https://user-images.githubusercontent.com/23312549/107671538-46693300-6cd7-11eb-9497-37615b174eb2.png)
