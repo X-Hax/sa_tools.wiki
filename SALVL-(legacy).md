@@ -1,6 +1,6 @@
 # Notice
 
-**SALVL is no longer in development. All its functionality is now available in [SADXLVL2](https://github.com/sonicretro/sa_tools/wiki/SADXLVL2).**
+**This page is for an old version of SALVL is no longer in development. All its functionality is now available in the [new version](https://github.com/sonicretro/sa_tools/wiki/SALVL).**
 
 # SALVL Overview
 SALVL is a very simple level viewer. It can be used to load, view, inspect, and export stages from:
