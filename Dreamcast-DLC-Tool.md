@@ -1,40 +1,128 @@
 # Sonic Adventure DLC Tool
 
-This is a command line tool to extract and rebuild DLC files for Sonic Adventure (Dreamcast).
+This tool lets you edit and create your own downloadable content for Sonic Adventure on the Dreamcast. The DLCs created with this tool can be played on real Dreamcast hardware without hacking the base game.
 
-## Basic usage
-**Extracting a DLC file**: `DLCTool <file.vms> [-w]`
+The easiest way to get started is to open the VMS file of [any official DLC](https://dreamcastlive.net/sonic-adventure-dlc/) or my [Tikal's Challenge DLC](http://dcmods.unreliable.network/owncloud/data/PiKeyAr/files/Various/TikalDLC.7z), change it the way you want and save it as a new VMS file.
 
-A new folder will be created with DLC assets and metadata.
+## VMS file structure
 
-**Building a DLC file from a folder**: `DLCTool <folder> [-d]`
-
-A DLC with a "_new" suffix will be created.
-
-## Additional switches
-`-w`: Extract raw binary section in addition to the model contained in it.
-
-`-d`: Don't encrypt the DLC file. The game won't recognize it but the file itself will be easier to inspect in a HEX editor.
-
-`-t`: Decrypt a raw binary file with Darksecond/Sappharad's code.
-
-## Getting started
-Extract any of the official DLCs, replace the converted resources, edit the metadata and rebuild the file.
-Each DLC file can store one model, up to 16 text strings per each language and optionally a soundbank with custom sounds and/or music.
-A DLC file contains the following sections: 
-1. A general VMU header with things like the title and the icon;
-2. An object layout (item table) to tell which objects to load in which level;
-3. A string table containing messages in different languages;
+A VMS file with SA1 DLC contains the following sections: 
+1. A general header common for all VMS files;
+2. An object layout (item table) to tell which objects to load in which level as well as flags to restrict the DLC to specific characters or versions of the game;
+3. A string table containing messages in different languages (up to 16 per language);
 4. A PVM file containing textures;
-5. (Optional) An MLT file containing sound effects or music;
-6. A PRS-compressed binary containing a model.
+5. (Optional) An MLT file containing sequenced sound effects or music;
+6. A PRS-compressed binary containing a model in the Ninja Basic format.
 
-When you extract a DLC file, sections 4 and 5 are extracted as individual files, and section 6 is extracted as a model in .SA1MDL (SA Tools) format.
-Sections 1-3 are converted to a single INI file (metadata), which will be explained below.
+## Using the editor
+### Main tab
+![Main tab](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_main.png)
 
-## Editing metadata
-The metadata file contains stuff like the name of the DLC, the messages displayed when you touch objects, and the item table.
-To add new objects to the game you need to edit the item table. Here's an example of an item with comments:
+Here you can change header information, set DLC regional and character locks and access the item table.
+
+#### Icon
+The icon must be a 32x32 bitmap. It's recommended to prepare a 16-color image for the icon. If the icon has more colors, it will be converted to a 16-color image with quality loss.
+
+#### About the DLC ID field
+
+For the game to recognize the DLC, its filename on the memory card should be `SONICADV_XXX`, where `XXX` is a 3-digit number unique to each DLC. IDs 0-199 are reserved for Japan-only DLCs. If you use a number lower than 200 for the ID, the game will only display messages in Japanese.
+
+Apart from the filename, DLC ID can also stored in the VMS file itself, but it doesn't seem to affect anything. Some official DLCs don't set the ID in the VMS file but they still use the correct filename with a unique ID. The `DLC ID` field in this tool sets both the filename and the field in the file.
+
+#### Regional locks
+
+Regional locks have been tested on the following versions of the game:
+
+- JP: Original Japanese release (1.007)
+- US: Original US release (1.004) and All Stars re-release (1.005)
+- EU: European release (1.003)
+- INT: Second Japanese release known as "Sonic Adventure International" (1.003)
+
+The behavior of the locks is as follows:
+
+- `Disabled` and `All Regions`: works on all versions of the game
+- `Japan`: JP, INT
+- `Exclude Europe`: All versions except EU
+- `Europe Only`: EU only
+
+#### Object Editor
+
+![Object Editor](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_object.png)
+
+This editor lets you change the item table.
+
+##### Object flags
+`Solid` - Enable collision.
+
+`Play Sound` - Play a sound when the object is triggered.
+
+`Show Message` - Show a message when the object is triggered.
+
+`Collision Only` - Disable all interactive elements and use the object as invisible collision.
+
+`Change Level` - Teleport the character to a different level when the object is triggered.
+
+`Collectible` - Make the object collectible.
+
+`Timer` - Use the object to count the time and keep track of how many items have been collected.
+
+`Challenge Start` - Use the object to start the timer.
+
+##### Notes and tips
+- An object cannot have both `Play Sound` and `Change Level` flags at the same time.
+- The `Texture` field sets texture ID on the sprite or the first material of the model.
+- For `Timer` objects, the `ID/Time/Total` field stores the number of objects to collect.
+- For `Challenge Start` objects, the same field stores the time limit. The format is the number of seconds divided by 10, e.g. 60 is 10 minutes.
+- For `Change Level` objects, the `Warp to: Level` field stores the level ID and the `Warp to: Act` field stores the act ID.
+- For `Play Sound` objects, the `Bank` field stores the soundbank ID and the `ID` field stores the sound ID in the soundbank. Bank 8 is the DLC soundbank, 15 is ADX music.
+- You can stop the stage's regular ADX music by playing bank 15 sound 110.
+
+##### Soundbank IDs
+The game uses the following soundbank IDs:
+- **0**: Common sounds (`COMMON_BANK00` in SADX)
+- **1**: Level-specific object sounds (`BANK01` files in SADX)
+- **2**: Common object sounds (`check_sheet_bank02` in SADX)
+- **3**: Character sounds (`BANK03` files in SADX)
+- **4**: Level-specific enemy sounds (`BANK04` files in SADX)
+- **5**: Level-specific background noises (`BANK05` files in SADX)
+- **6**: Character voice clips and cutscene sounds (`BANK06` and `E_` banks in SADX)
+- **7**: Chao-related music in SA1's ALIFE.MLT (does not exist in SADX)
+- **8**: Extra sounds and music in SA1 DLCs (does not exist in SADX)
+- **15**: Music and voices
+
+At the moment there is no list of sound effect IDs, although the headers in the SADX disassembly or the [SADX Debug Mode](https://github.com/PiKeyAr/sadx-debug-mode) mod can be helpful.
+
+
+### Messages tab
+![Messages tab](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_message.png)
+
+Text strings must be 64 characters long or less. Japanese strings must be 32 characters or less. Use TAB (actual tabulation) for text centering.
+
+### Textures tab 
+![Textures tab](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_texture.png)
+
+The tool can import PVM files created with Texture Editor or ArchiveTool. 
+- To save space, use as few textures as possible and compress them using the VQ4 PVR format. You can save textures in this format using the PVR plugin for Photoshop.
+- You can also squish rectangular textures into squares for use with rectangular banners. Use the `Rectangle` checkbox to preview them in stretched mode.
+ 
+### Sound tab 
+![Sound tab](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_sound.png)
+
+The tool can import and export Dreamcast Multi-Unit (MLT) files. 
+
+- The soundbank in the MLT file is loaded as Bank 8 in the game. 
+- At the moment SA Tools cannot edit MLT files, although you can extract some information from them using the [command line tools](https://github.com/sonicretro/sa_tools/wiki/Using-Command-Line-Tools).
+
+### Import and export
+
+The `Export` option in the `File` menu lets you export the VMS file as a folder that can be loaded by the Dreamcast DLC mod in the PC version of SADX. The `Import` option allows to load exported data back into the editor.
+
+![Export](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_export.png)
+
+When you export DLC data, the model is extracted in the `SA1MDL` format supported by [SAMDL](https://github.com/sonicretro/sa_tools/wiki/SAMDL). Other sections are converted to a single INI file (metadata), which are explained below.
+
+The metadata INI file contains things like the name of the DLC, the messages displayed when you touch objects, and the item table.
+Although this is no longer necessary, you can edit this data manually in a text editor. Here's an example of an item with comments:
 
 ```
 [Item 0] // Item index, increases for every next item.
@@ -44,7 +132,7 @@ ScaleX=10 // Scale of the model/sprite multiplied by 10, e.g. 10 means the objec
 ScaleY=10
 ScaleZ=10
 ObjectType=TYPE_MODEL // Kind of object. Can be TYPE_MODEL (3D model), TYPE_SPRITE (flat model), TYPE_INVISIBLE (no geometry).
-Flags=FLAG_MESSAGE, FLAG_WARP // Object flags (see below).
+Flags=FLAG_MESSAGE, FLAG_WARP // Object flags.
 MessageID=3 // ID of text string to display when you touch the object.
 CollectibleID=1 // IDs for collectible objects. Each collectible needs to have a different ID that ranges from 1 to the total number of objects.
 TriggerRadius=20 // Distance required to trigger the object's action.
@@ -62,45 +150,34 @@ Y=0
 Z=1600
 ```
 
-## Object flags
-`FLAG_SOLID` - Enable collision.
+#### Notes
+- Sound data (MLT) is not compatible with the PC version.
+- At the moment you have to replace an existing DLC in the mod to load your DLC in the PC version.
+- For editing message strings manually, use `\n` for newlines and `TAB` (actual tabulation) for text centering.
 
-`FLAG_SOUND` - Play a sound when the object is triggered.
+### VMI Editor
 
-`FLAG_MESSAGE` - Show a message when the object is triggered.
+A VMI file is required for the DLC to be compatible with the Dreamcast browser and some emulators (such as redream). The VMI file is created automatically when you save the VMS file (this can be disabled in the `Edit` menu). You can also edit an existing VMI file manually using the VMI Editor in the `Tools` menu.
 
-`FLAG_COLLISION_ONLY` - Disable all interactive elements and use the object as invisible collision.
+![VMI Editor](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_vmi.png)
 
-`FLAG_WARP` - Teleport the character to a different level when the object is triggered.
-
-`FLAG_COLLECTIBLE` - Make the object collectible.
-
-`FLAG_TIMER` - Use the object to count the time and keep track of how many items have been collected.
-
-`FLAG_CHALLENGE` - Use the object to start the timer.
-
-Notes: 
-For objects with `FLAG_TIMER`, the `CollectibleID` field stores the number of objects to collect. 
-
-For objects with `FLAG_CHALLENGE`, the same field stores the maximum time to complete the challenge. The format is number of seconds divided by 10, e.g. 60 is 10 minutes.
-For objects with `FLAG_WARP` the `WarpLevelOrSoundbank` field stores the level ID and `WarpActOrSoundID` field stores the act ID.
-For objects with `FLAG_SOUND` the `WarpLevelOrSoundbank` field stores the bank ID and `WarpActOrSoundID` field stores the sound ID. Bank 8 is the DLC soundbank, 15 is ADX music.
-
-## Tips
-* It's recommended to prepare a 16-color bitmap for the icon. If the edited icon has more colors, it will be quantized with possible loss of quality.
-
-* Text strings must be 64 characters long or less. Japanese strings must be 32 characters or less. Use `\n` for newlines and TAB (actual tabulation) for text centering.
-
-* To save space, use as few textures as possible and compress them using the VQ4 PVR format. You can save textures in this format using the PVR plugin for Photoshop.
-
-* You can stop the stage's regular ADX music by playing bank 15 sound 110.
-
+- If you want to make the file downloadable with the Dreamcast's browser, make sure the `Resource` field matches the VMS filename on the server. For example if the VMS file is called `TIKAL.VMS`, the `Resource` string should be `TIKAL`.
+- `Resource Name` cannot be longer than 8 characters.
+- `File Name` must be `SONICADV_XXX`, where `XXX` is a 3-digit number.
+- `File Name` must be 12 characters.
+- Always set `File Number` to 1.
+ 
 ## Troubleshooting
-If the game doesn't pick up your DLC file, check the following:
+If the browser or the emulator cannot import your DLC file, check the following:
 
-1. The filename on the VMU must be `SONICADV_XXX`, where `XXX` is any 3-digit number. For example, a file named `SONICADV_512` will be detected by the game.
-2. If you have used the `-d` switch, make sure you aren't uploading an unencrypted file to the VMU.
-3. If the VMS file size isn't divisible by 512, append extra zeroes at the end of the file (the tool tries to do this automatically).
+1. Make sure the filename in the VMI file matches the VMS filename.
+2. Make sure `Resource Name` in the VMI is 8 characters or less.
+
+If the file is imported successfully but the game doesn't load the DLC, check the following:
+
+1. The filename on the VMU must be `SONICADV_XXX`, where `XXX` is a 3-digit number. For example, a file named `SONICADV_512` will be detected by the game.
+2. Make sure you aren't uploading an unencrypted file to the VMU. `Encrypt VMS files` in the `Edit` menu must be checked before you save the file.
+3. Check region and character locks.
 
 ## Credits
 **Sappharad**: providing C# code to decrypt VMS files and cracking the DLC checksum
