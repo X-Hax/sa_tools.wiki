@@ -16,7 +16,7 @@ A VMS file with SA1 DLC contains the following sections:
 
 ## Using the editor
 ### Main tab
-![Main tab](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_main.png)
+![Main tab](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_main.png)
 
 Here you can change header information, set DLC regional and character locks and access the item table.
 
@@ -47,7 +47,7 @@ The behavior of the locks is as follows:
 
 #### Object Editor
 
-![Object Editor](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_object.png)
+![Object Editor](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_object.png)
 
 This editor lets you change the item table.
 
@@ -94,19 +94,19 @@ At the moment there is no list of sound effect IDs, although the headers in the 
 
 
 ### Messages tab
-![Messages tab](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_message.png)
+![Messages tab](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_message.png)
 
 Text strings must be 64 characters long or less. Japanese strings must be 32 characters or less. Use TAB (actual tabulation) for text centering.
 
 ### Textures tab 
-![Textures tab](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_texture.png)
+![Textures tab](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_texture.png)
 
 The tool can import PVM files created with Texture Editor or ArchiveTool. 
 - To save space, use as few textures as possible and compress them using the VQ4 PVR format. You can save textures in this format using the PVR plugin for Photoshop.
 - You can also squish rectangular textures into squares for use with rectangular banners. Use the `Rectangle` checkbox to preview them in stretched mode.
  
 ### Sound tab 
-![Sound tab](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_sound.png)
+![Sound tab](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_sound.png)
 
 The tool can import and export Dreamcast Multi-Unit (MLT) files. 
 
@@ -117,7 +117,7 @@ The tool can import and export Dreamcast Multi-Unit (MLT) files.
 
 The `Export` option in the `File` menu lets you export the VMS file as a folder that can be loaded by the Dreamcast DLC mod in the PC version of SADX. The `Import` option allows to load exported data back into the editor.
 
-![Export](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_export.png)
+![Export](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_export.png)
 
 When you export DLC data, the model is extracted in the `SA1MDL` format supported by [SAMDL](https://github.com/sonicretro/sa_tools/wiki/SAMDL). Other sections are converted to a single INI file (metadata), which are explained below.
 
@@ -159,7 +159,7 @@ Z=1600
 
 A VMI file is required for the DLC to be compatible with the Dreamcast browser and some emulators (such as redream). The VMI file is created automatically when you save the VMS file (this can be disabled in the `Edit` menu). You can also edit an existing VMI file manually using the VMI Editor in the `Tools` menu.
 
-![VMI Editor](https://github.com/sonicretro/sa_tools/blob/Docs/Documentation/images/DLCTool/dlc_vmi.png)
+![VMI Editor](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_vmi.png)
 
 - If you want to make the file downloadable with the Dreamcast's browser, make sure the `Resource` field matches the VMS filename on the server. For example if the VMS file is called `TIKAL.VMS`, the `Resource` string should be `TIKAL`.
 - `Resource Name` cannot be longer than 8 characters.
