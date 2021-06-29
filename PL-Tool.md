@@ -1,0 +1,1 @@
+Sorry, there is no documentation at the moment. For Sonic Adventure lighting and PL files, have a look [here](https://dcmods.unreliable.network/owncloud/data/PiKeyAr/files/PLTool/Documentation/).
