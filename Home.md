@@ -1,31 +1,25 @@
-Welcome to the sa_tools wiki! This page is still heavily work in progress
+<div style="text-align:center"><img src="images/sa_tools_banner.png" /></div>
 
-An index of the pages, sorted by workflow:
+Welcome to the SA Tools wiki! Here's where you can find documentation and guides for these tools.
 
-All Modding:
-- [System Requirements](https://github.com/sonicretro/sa_tools/wiki/System-Requirements)
-- [Starting a new Mod Project](https://github.com/sonicretro/sa_tools/wiki/Starting-a-new-Mod-Project)
+Before getting started, please make sure you check out the [System Requirements](System-Requirements) to make sure you can use the tools.
 
-Level Design:
+Once you're all set, these are the most useful pages regarding projects, making mods, and the two most used tools.
+- [Making Projects and mods with the SA Tools Hub](SA-Tools-Hub)
 - [SALVL Overview](SALVL)
-
-Character Mod (SADX):
-- SADX Character modding overview (create this)
 - [SAMDL Overview](SAMDL)
 
-Character Mod (SA2):
-- SA2 Character modding overview (create this)
-- - [Video SA2 Character Modding Guide](https://www.youtube.com/watch?v=cjyFdoDES90)
-- [SAMDL Overview](SAMDL)
+If you're looking to do things a little more manually (or work with the Dreamcast or Gamecube titles) the below links will help you out.
+- [Working with Binary Files](Working-with-Binary-Files)
+- [Using Command Line Tools](Using-Command-Line-Tools)
 
-Miscellaneous info:
-- [Working with Binary Files](https://github.com/sonicretro/sa_tools/wiki/Working-with-Binary-Files)
-- [Using Command Line Tools](https://github.com/sonicretro/sa_tools/wiki/Using-Command-Line-Tools)
+Below you'll find links to additional resources to help get started with modding.
+- [The SADX Hacking Guide](https://github.com/kellsnc/sadx-modding-guide/wiki)
+- [The SA2 Hacking Guide](https://github.com/X-Hax/SA2BModdingGuide/wiki)
+- [Justin113D's BlenderSASupport Addon](https://github.com/Justin113D/BlenderSASupport)
+- [Video Guide for SA2 Character Modding](https://www.youtube.com/watch?v=cjyFdoDES90)
 
 ***
-Non modding workflows:
+And if you're looking to just get the assets from the games, these two links should help you out.
 - [Manual Data / Asset Ripping](Data-Ripping)
-
-***
-Here for dumping assets to external formats?
 - [Asset Exporting](Exporting-Assets)
