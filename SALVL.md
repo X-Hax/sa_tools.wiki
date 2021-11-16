@@ -1,3 +1,5 @@
+***Note: This is using images from an older version of the software. Some things may look different.***
+
 SALVL (formerly SADXLVL2) is a level editor for Sonic Adventure games. It is mainly meant for editing SADX PC (2004) level layouts but it also has limited support for other games.
 
 ## Navigating the Editor

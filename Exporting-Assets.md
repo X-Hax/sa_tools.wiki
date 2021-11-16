@@ -1,3 +1,5 @@
+***Note: Some changes have occurred to the tools listed below. Most changes are just visual.***
+
 This guide will serve as a little lesson on how to dump your assets into external files for use with external programs like Blender, 3DS Max, Maya, Photoshop, etc. 
 
 Before we get started, please follow any of the below guides to obtain the assets from a game you may wish to dump from:\

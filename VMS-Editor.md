@@ -1,4 +1,37 @@
-# Sonic Adventure DLC Tool
+# VMS Editor
+This tool was developed to work with Dreamcast VMS files, specifically those for SA1 at the time of this writing. The tool features three different user modes. Below you'll find sections dedicated to each most and how each one works.
+
+##### Table of Contents
+- [Chao Editor](#chao-editor)
+- [DLC Editor](#dlc-editor)
+  - [VMS File Structure](#vms-file-structure)
+  - [Using the Editor](#using-the-editor)
+    - [Main Tab](#main-tab)
+      - [Icon](#icon)
+      - [About the DLC Field](#about-the-dlc-field)
+      - [Region Locking](#regional-locks)
+      - [Object Editor](#object-editor)
+        - [Object Flags](#object-flags)
+        - [Notes and Tips](#notes-and-tips)
+        - [Soundbank IDs](#soundbank-ids)
+    - [Messages Tab](#messages-tab)
+    - [Textures Tab](#textures-tab)
+    - [Sound Tab](#sound-tab)
+    - [Importing and Exporting](#import-and-export)
+  - [Additional Notes](#additional-notes)
+- [VMI Editor](#vmi-editor)
+- [Troubleshooting](#troubleshooting)
+- [Credits](#credits)
+- [SA1 DLC File Format](#sa1-dlc-file-format)
+
+---
+
+# Chao Editor
+(This tool currently does not have documentation written for it.)
+
+---
+
+# DLC Editor
 
 This tool lets you edit and create your own downloadable content for Sonic Adventure on the Dreamcast. The DLCs created with this tool can be played on real Dreamcast hardware without hacking the base game.
 
@@ -150,16 +183,18 @@ Y=0
 Z=1600
 ```
 
-#### Notes
+## Additional Notes
 - Sound data (MLT) is not compatible with the PC version.
 - At the moment you have to replace an existing DLC in the mod to load your DLC in the PC version.
 - For editing message strings manually, use `\n` for newlines and `TAB` (actual tabulation) for text centering.
 
-### VMI Editor
+---
+
+# VMI Editor
 
 A VMI file is required for the DLC to be compatible with the Dreamcast browser and some emulators (such as redream). The VMI file is created automatically when you save the VMS file (this can be disabled in the `Edit` menu). You can also edit an existing VMI file manually using the VMI Editor in the `Tools` menu.
 
-![VMI Editor](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_vmi.png)
+![VMI Editor](images/DLCTool/dlc_vmi.png)
 
 - If you want to make the file downloadable with the Dreamcast's browser, make sure the `Resource` field matches the VMS filename on the server. For example if the VMS file is called `TIKAL.VMS`, the `Resource` string should be `TIKAL`.
 - `Resource Name` cannot be longer than 8 characters.
@@ -167,7 +202,7 @@ A VMI file is required for the DLC to be compatible with the Dreamcast browser a
 - `File Name` must be 12 characters.
 - Always set `File Number` to 1.
  
-## Troubleshooting
+# Troubleshooting
 If the browser or the emulator cannot import your DLC file, check the following:
 
 1. Make sure the filename in the VMI file matches the VMS filename.
@@ -179,12 +214,12 @@ If the file is imported successfully but the game doesn't load the DLC, check th
 2. Make sure you aren't uploading an unencrypted file to the VMU. `Encrypt VMS files` in the `Edit` menu must be checked before you save the file.
 3. Check region and character locks.
 
-## Credits
+# Credits
 **Sappharad**: providing C# code to decrypt VMS files and cracking the DLC checksum
 
 **Darksecond**: original Perl code to decrypt VMS files
 
-## Additional info
+# SA1 DLC File Format
 For nerds here's an overview of SA1 DLC structures:
 
 ```

@@ -1,3 +1,5 @@
+***Note: The below was written before several changes occurred to SAMDL.***
+
 # SAMDL
 SAMDL is the model editor in SA Tools. It lets you view and edit hierarchical models, as well as inspect their properties, swap textures, swap meshes, and preview their animations.
 

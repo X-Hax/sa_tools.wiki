@@ -1,6 +1,6 @@
 ## Binary Files
 
-In Sonic Adventure 1/2 and its ports most assets are compiled into the game's executable or other binary files. The formats of these files can differ depending on the platform and the version of the game. SA Tools allow to rip ("split") the assets from binary files automatically for some games (see [Data Ripping](https://github.com/sonicretro/sa_tools/wiki/Data-Ripping)), but you can also work with binary files directly.
+In Sonic Adventure 1/2 and its ports most assets are compiled into the game's executable or other binary files. The formats of these files can differ depending on the platform and the version of the game. SA Tools allow to rip ("split") the assets from binary files automatically for several supported titles. See the [SA Tools Hub](SA-Tools-Hub) for getting started with creating projects which split content out of the currently supported titles and versions. You can also work with binary files directly.
 
 To open a level, a model or an animation stored in a binary file, you need to know several things, which are explained below.
 
