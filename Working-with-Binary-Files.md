@@ -41,12 +41,22 @@ The tools need the address (offset) of the level or model in the binary file to 
 | DLL files | 10000000 |
 | 1ST_READ.BIN (Dreamcast) | 8C010000 |
 | REL files (Gamecube) | C900000 |
+| SonicApp.exe (X360) | 82000000 |
 
 SA Tools use a fixed key of `0xC900000` for fixing REL pointers. Use this key for any REL file from any game.
 
-### Byte order
+### Start offset
+In SADX X360, the actual data starts at `0xC800` rather than `0x0`. The "Start Offset" checkbox in SAMDL can be used to specify where the data starts without changing the key.
 
+### Byte order
 All Dreamcast and most PC files are Little Endian. Gamecube, X360 and PS3 files are Big Endian. Some files in SA2 PC are Big Endian.
+
+### "Reversed" byte order for colors and UVs
+- In SADX Gamecube basic models, material and vertex colors are stored as RGBA as opposed to the regular Big Endian order of ARGB or the regular Little Endian order of BGRA.
+- In SADX Gamecube basic models, UVs are stored in the Little Endian order: VU.
+- Some chunk models in SA2B Gamecube and SA2 PC (such as Chao Garden trees) store vertex colors as RGBA (SA2B) or ARGB (SA2 PC).
+
+Use the "Reverse" checkbox in SAMDL when you want to open such models.
 
 ### Level and Model Formats
 
