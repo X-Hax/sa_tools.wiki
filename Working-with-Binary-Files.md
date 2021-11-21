@@ -8,7 +8,7 @@ To open a level, a model or an animation stored in a binary file, you need to kn
 
 If the file has a PRS extension, it is compressed. You can still open the file directly in the tools, but if you want to inspect it in a HEX editor you will need to decompress it first. Some REL files in SADX Gamecube are also compressed. You can tell the REL file is compressed by the presence of the `SaCompGC` ASCII string near the beginning of the file.
 
-You can use ArchiveTool from command line tools to decompress PRS and REL files.
+You can use ArchiveTool from command line tools to decompress PRS and REL files. If you use SAMDL to open models from these files, they will be decompressed automatically.
 
 ### Address and Key
 
@@ -46,7 +46,7 @@ The tools need the address (offset) of the level or model in the binary file to 
 SA Tools use a fixed key of `0xC900000` for fixing REL pointers. Use this key for any REL file from any game.
 
 ### Start offset
-In SADX X360, the actual data starts at `0xC800` rather than `0x0`. The "Start Offset" checkbox in SAMDL can be used to specify where the data starts without changing the key.
+In SADX X360, the actual data starts at `0xC800` rather than `0x0`. The "Start Offset" field in SAMDL can be used to specify where the data starts without changing the key.
 
 ### Byte order
 All Dreamcast and most PC files are Little Endian. Gamecube, X360 and PS3 files are Big Endian. Some files in SA2 PC are Big Endian.
@@ -91,7 +91,20 @@ This is a proprietary format used in Billy Hatcher and some other Gamecube title
 * SA2B
 * SA2 PC
 
-Although this format is called "Gamecube", SADX Gamecube doesn't use it. SA2B and SA2 PC use both Chunk and GC models, as well as Basic models for level collision. In SA2B and SA2PC the levels can also be in the old "SA2" format, which doesn't use GC models, and in the new "SA2B" format, which uses both Chunk and GC models.
+Although this format is called "GC", SADX Gamecube doesn't use it. SA2B and SA2 PC use both Chunk and GC models, as well as Basic models for level collision. In SA2B and SA2PC the levels can also be in the old "SA2" format, which doesn't use GC models, and in the new "SA2B" format, which uses both Chunk and GC models.
+
+### Data structures
+#### Model (Attach)
+This structure contains the model radius for clipping as well as pointers to vertex and material data. The exact layout of the structure is different depending on the model format. See `NJS_MODEL` for Basic, `NJS_MODEL_SADX` for Basic+, `NJS_CNK_MODEL` for Chunk.
+
+#### Object
+This is `NJS_OBJECT` from Katana SDK. This structure contains a pointer to the Model (Attach) structure, as well as object flags and position, rotation and scale data. Objects support a node-based hierarchy so they can have "child" and "sibling" objects.
+
+#### Motion
+This is `NJS_MOTION` from Katana SDK. It contains node animation data.
+
+#### Action
+This is `NJS_ACTION` from Katana SDK. It consists of a pointer to an `NJS_OBJECT` and another pointer to an `NJS_MOTION`.
 
 ## Finding assets in binary files when the address is unknown
 
