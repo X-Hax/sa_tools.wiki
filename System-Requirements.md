@@ -10,9 +10,9 @@
 
 ## Software
 
-* Windows 7 or later
+* Windows 7 SP1 or later (x64 only)
 
-* [NET Framework 4.8 (runtime)](https://dotnet.microsoft.com/download/dotnet-framework)
+* [.NET Desktop Runtime 5.0.0 or later](https://dotnet.microsoft.com/download/dotnet/5.0)
 
 * [DirectX 9 June 2010 End-User runtimes](https://dcmods.unreliable.network/owncloud/data/PiKeyAr/files/Setup/data/directx_Jun2010_redist.exe)
 
