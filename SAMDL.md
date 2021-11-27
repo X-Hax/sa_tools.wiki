@@ -37,5 +37,22 @@ _The same model, after textures have been loaded_
 Add info about loading animations here
 - Don't forget to include the default hotkeys
 
-# Swapping pieces with the Model Library
+## Swapping pieces with the Model Library
 Describe this
+
+## Model Import
+**If you are using Blender, instead of using Assimp it is recommended to use SAMDL's native formats of `sa1mdl` or `sa2mdl`, and import/export them directly in Blender using [Justin's Blender addon](https://github.com/Justin113D/BlenderSASupport).**
+
+SAMDL can import and export models in DAE, OBJ and FBX formats using the [Assimp library](https://github.com/assimp/assimp). Assimp support is experimental and may not work reliably. 
+
+The Assimp Import dialog has the following options:
+
+_Model Format_: See [Model Formats](https://github.com/X-Hax/sa_tools/wiki/Working-with-Binary-Files#level-and-model-formats).
+
+_Import as_:
+- Nodes: Import the model as a hierarchy where each mesh is a node
+- Single Model: Import all meshes as a single node
+
+_Import Root Node_: Enable to import the root node in Collada, disable to import from the first child node.
+
+_Legacy OBJ Import_: Use old OBJ import instead of Assimp. Legacy OBJ import is more limited than Assimp but it preserves vertex order. It is only available for Basic models.
