@@ -55,4 +55,4 @@ _Import as_:
 
 _Import Root Node_: Enable to import the root node in Collada, disable to import from the first child node. If the model is missing meshes, try toggling this option.
 
-_Legacy OBJ Import_: Use old OBJ import instead of Assimp. Legacy OBJ import is more limited than Assimp but it preserves vertex order. It is only available for Basic models and the OBJ model format.
+_Legacy OBJ Import_: Use old OBJ import instead of Assimp. Legacy OBJ import is more limited than Assimp and is only available for Basic single node models and the OBJ model format.
