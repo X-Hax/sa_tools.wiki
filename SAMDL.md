@@ -41,7 +41,7 @@ Add info about loading animations here
 Describe this
 
 ## Model Import
-**If you are using Blender, instead of using Assimp it is recommended to use SAMDL's native formats of `sa1mdl` or `sa2mdl`, and import/export them directly in Blender using [Justin's Blender addon](https://github.com/Justin113D/BlenderSASupport).**
+**If you are using Blender, instead of using SAMDL's import/export features it is recommended to use SAMDL's native formats of `sa1mdl` or `sa2mdl`, and import/export them directly in Blender using [Justin's Blender addon](https://github.com/Justin113D/BlenderSASupport).**
 
 SAMDL can import and export models in DAE, OBJ and FBX formats using the [Assimp library](https://github.com/assimp/assimp). Assimp support is experimental and may not work reliably. 
 
