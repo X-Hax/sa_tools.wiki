@@ -65,6 +65,7 @@ Each Character Light can be configured with the following parameters:
 
 #### Notes on Lights
 - The lighting system described above is used in SADX Gamecube and later ports. The original Dreamcast version uses a different system that loads lighting data from PL and SL files. Use [PLTool](https://github.com/X-Hax/sa_tools/wiki/PL-Tool) to edit those.
+- The lights are applied differently in the Gamecube version, so the same values will produce different results in the PC version.
 - The Gamecube version generates 256-color palettes for diffuse (Color 1 and Color 2) and specular (Specular 1 and Specular 2) character lighting, which are used as a lookup texture in a way similar to the palettes in the original Dreamcast game's lighting system. However, in all later ports (including the PC version) there is no palette generation, and only Ambient Color and Specular 1 RGB have any meaningful effect.
 - Specular lighting is disabled for Stage Lights, and the `Specular` value has no effect.
 - The `Diffuse` value has no effect on Character Lights.
