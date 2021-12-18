@@ -30,7 +30,7 @@ The following menu buttons alter the behavior of the transform handle
 ![Transform Tools](https://user-images.githubusercontent.com/23312549/107671538-46693300-6cd7-11eb-9497-37615b174eb2.png)
 
 ### Lights Editor
-SADX has two types of light data: Stage Lights (`LE_LIGHT_ENV`) and Character Lights (`LE_PALIGHT_ENV`). Stage Lights are used for level and most object lighting, while Character Lights are used for characters, some specific enemies and bosses. You can edit both types of lights and preview changes in the editor. If a light of a selected type is not present in the selected level, click the `+` button to create it (if a light already exists, it will be overwritten with default data). To clear the current light, click the `-` button. Click `Apply` to update the lights in the main editor.
+SADX has two types of light data: Stage Lights (`LE_LIGHT_ENV`) and Character Lights (`LE_PALIGHT_ENV`). Stage Lights are used for level and object models, while Character Lights are used for characters, some specific enemies and bosses. You can edit both types of lights and preview changes in the editor. If a light of a selected type is not present in the selected level, click the `+` button to create it (if a light already exists, it will be overwritten with default data). To clear the current light, click the `-` button. Click `Apply` to update the lights in the main editor.
 #### Stage Lights
 ![Stage Lights](https://github.com/sonicretro/sa_tools/wiki/images/SALVL/stagelights.png)
 
@@ -55,7 +55,7 @@ Each Character Light can be configured with the following parameters:
 - Use Direction: If this flag is enabled, the game will use this light's direction; if this flag is disabled, the game will use the Stage Light's direction
 - Ignore Direction: If this flag is enabled, light direction will not be set
 - Double: If this flag is enabled, an additional light will be created with an inverted direction
-- Diffuse: Light intensity
+- Diffuse: Unused
 - Light Direction
 - Ambient Color
 - Color 1 RGB and Power: First component used for diffuse palette generation (see notes)
@@ -65,7 +65,7 @@ Each Character Light can be configured with the following parameters:
 
 #### Notes on Lights
 - The lighting system described above is used in SADX Gamecube and later ports. The original Dreamcast version uses a different system that loads lighting data from PL and SL files. Use [PLTool](https://github.com/X-Hax/sa_tools/wiki/PL-Tool) to edit those.
-- The Gamecube version generates 256-color palettes for diffuse (Color 1 and Color 2) and specular (Specular 1 and Specular 2) character lighting, which are used as a lookup texture in a way similar to the palettes in the original Dreamcast game's lighting system. However, in all later ports, including the PC version there is no palette generation, and only Ambient Color and Specular 1 RGB have any meaningful effect.
+- The Gamecube version generates 256-color palettes for diffuse (Color 1 and Color 2) and specular (Specular 1 and Specular 2) character lighting, which are used as a lookup texture in a way similar to the palettes in the original Dreamcast game's lighting system. However, in all later ports (including the PC version) there is no palette generation, and only Ambient Color and Specular 1 RGB have any meaningful effect.
 - Specular lighting is disabled for Stage Lights, and the `Specular` value has no effect.
 - The `Diffuse` value has no effect on Character Lights.
 - For Station Square and the Mystic Ruins, Act 0 is Day, Act 1 is Evening and Act 2 is Night. Sky Deck Act 3 and Twinkle Park entrance area in Station Square use hardcoded lighting that cannot be edited in SALVL. Casinopolis has hardcoded light rotation. Some other levels have hardcoded ambient color or light direction overrides.
