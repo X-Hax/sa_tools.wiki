@@ -35,33 +35,33 @@ SADX has two types of light data: Stage Lights (`LE_LIGHT_ENV`) and Character Li
 ![Stage Lights](https://github.com/sonicretro/sa_tools/wiki/images/SALVL/stagelights.png)
 
 Each act in a level can have up to four Stage Lights. You can switch between the four lights using the Light Index control. Each light has the following parameters:
-- Diffuse Color
-- Ambient Color
-- Diffuse: Directional light intensity
-- Specular: Unused
-- Use Direction: Indicates a directional light; if this flag is disabled, only ambient lighting will be used
-- Light Direction
+- **Diffuse Color**
+- **Ambient Color**
+- **Diffuse**: Directional light intensity
+- **Specular**: Unused
+- **Use Direction**: Indicates a directional light; if this flag is disabled, only ambient lighting will be used
+- **Light Direction**
 
 #### Character Lights
 ![Character Lights](https://github.com/sonicretro/sa_tools/wiki/images/SALVL/charlights.png)
 
 Each act in a level has three types of Character Lights:
-- Character: Used for most playable characters and NPCs, as well as some enemies such as the Spinners
-- Character Alt.: Additional light type used for Super Sonic, E-102 Gamma and some Egg Carrier NPCs
-- Boss: Used for boss models
+- **Character**: Used for most playable characters and NPCs, as well as some enemies such as the Spinners
+- **Character Alt.**: Additional light type used for Super Sonic, E-102 Gamma and some Egg Carrier NPCs
+- **Boss**: Used for boss models
 
 Each Character Light can be configured with the following parameters:
-- Enabled: If this flag is off, the game will use the light from the previous act, or a default one if it doesn't exist or is disabled
-- Use Direction: If this flag is enabled, the game will use this light's direction; if this flag is disabled, the game will use the Stage Light's direction
-- Ignore Direction: If this flag is enabled, light direction will not be set
-- Double: If this flag is enabled, an additional light will be created with an inverted direction
-- Diffuse: Unused
-- Light Direction
-- Ambient Color
-- Color 1 RGB and Power: First component used for diffuse palette generation (see notes)
-- Color 2 RGB and Power: Second component used for diffuse palette generation (see notes)
-- Specular 1 RGB and Power: First component used for specular palette generation (see notes)
-- Specular 2 RGB and Power: Second component used for specular palette generation (see notes)
+- **Enabled**: If this flag is off, the game will use the light from the previous act, or a default one if it doesn't exist or is disabled
+- **Use Direction**: If this flag is enabled, the game will use this light's direction; if this flag is disabled, the game will use the Stage Light's direction
+- **Ignore Direction**: If this flag is enabled, light direction will not be set
+- **Double**: If this flag is enabled, an additional light will be created with an inverted direction
+- **Diffuse**: Unused
+- **Light Direction**
+- **Ambient Color**
+- **Color 1 RGB and Power**: First component used for diffuse palette generation (see notes)
+- **Color 2 RGB and Power**: Second component used for diffuse palette generation (see notes)
+- **Specular 1 RGB and Power**: First component used for specular palette generation (see notes)
+- **Specular 2 RGB and Power**: Second component used for specular palette generation (see notes)
 
 #### Notes on Lights
 - The lighting system described above is used in SADX Gamecube and later ports. The original Dreamcast version uses a different system that loads lighting data from PL and SL files. Use [PLTool](https://github.com/X-Hax/sa_tools/wiki/PL-Tool) to edit those.
@@ -70,3 +70,17 @@ Each Character Light can be configured with the following parameters:
 - Specular lighting is disabled for Stage Lights, and the `Specular` value has no effect.
 - The `Diffuse` value has no effect on Character Lights.
 - For Station Square and the Mystic Ruins, Act 0 is Day, Act 1 is Evening and Act 2 is Night. Sky Deck Act 3 and Twinkle Park entrance area in Station Square use hardcoded lighting that cannot be edited in SALVL. Casinopolis has hardcoded light rotation. Some other levels have hardcoded ambient color or light direction overrides.
+
+### Fog Editor
+![Fog Editor](https://github.com/sonicretro/sa_tools/wiki/images/SALVL/fogeditor.png)
+SADX PC has fog settings for each detail (clip) level. Since lower clip settings were meant for underpowered machines by 2004 standards, in the majority of cases there is no point in using anything other than High (Far).
+The following fog parameters can be adjusted:
+- **Fog Toggle**: Enables or disables fog for this act and detail setting.
+- **Fog Start**: Distance from camera where fog starts.
+- **Fog End**: Distance from camera where fog ends.
+- **Fog Color**
+
+#### Notes on Fog
+- Positive and negative values for Fog Start and Fog End produce the same results.
+- The game uses default fog settings if the difference between Fog Start and Fog End is too small. This behavior is replicated in the editor.
+- The A value in Fog Color is ignored.
