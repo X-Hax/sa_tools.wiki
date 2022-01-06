@@ -73,7 +73,9 @@ Each Character Light can be configured with the following parameters:
 
 ### Fog Editor
 ![Fog Editor](https://github.com/sonicretro/sa_tools/wiki/images/SALVL/fogeditor.png)
-SADX PC has fog settings for each detail (clip) level. Since lower clip settings were meant for underpowered machines by 2004 standards, in the majority of cases there is no point in using anything other than High (Far).
+
+SADX PC has fog settings for each detail (clip) level. Since lower clip settings were meant for underpowered machines by 2004 standards, in the majority of cases there is no point in using anything other than High (Far). If a selected act in a stage does not have fog data, click the `+` button to create it (if fog data already exists, it will be overwritten with default data). To remove current fog data, click the `-` button. Click `Apply` to update fog in the main editor.
+
 The following fog parameters can be adjusted:
 - **Fog Toggle**: Enables or disables fog for this act and detail setting.
 - **Fog Start**: Distance from camera where fog starts.
