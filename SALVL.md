@@ -86,3 +86,4 @@ The following fog parameters can be adjusted:
 - Positive and negative values for Fog Start and Fog End produce the same results.
 - The game uses default fog settings if the difference between Fog Start and Fog End is too small. This behavior is replicated in the editor.
 - The A value in Fog Color is ignored.
+- In some areas, such as Lost World Act 2, there are hardcoded fog overrides that cannot be edited in SALVL.
