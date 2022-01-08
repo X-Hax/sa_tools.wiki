@@ -87,3 +87,8 @@ The following fog parameters can be adjusted:
 - The game uses default fog settings if the difference between Fog Start and Fog End is too small. This behavior is replicated in the editor.
 - The A value in Fog Color is ignored.
 - In some areas, such as Lost World Act 2, there are hardcoded fog overrides that cannot be edited in SALVL.
+- In the Mystic Ruins, the following Acts are used for different times of day: 
+  - Day: Level act number matches fog act number
+  - Evening: Act 0 (Station) is 4, Acts 1 (Angel Island) and 2 (Jungle) are 5
+  - Night: Act 0 (Station) is 6, Acts 1 (Angel Island) and 2 (Jungle) are 7
+  - Act 3 (Mystic Ruins Base) always uses 3
