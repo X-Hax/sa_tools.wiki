@@ -144,22 +144,26 @@ Creating a project with the SA Tools Hub is a fairly hassle free process. It als
 The first step will be to press the **New Project** ![btnNew] button. This will open the New Project tool window. 
 
 ![newProj_start]
-## Choosing a Project Template
-Here you'll be able to select a template in the drop down. Let's have a quick run down of the templates so you better understand what each one is for. 
 
-![newProj_template]\
- - **PC Templates** - These templates are for SADX PC (2004) and SA2 PC. **These are the only templates where you can build a mod.**
- - **DC Templates** - These templates are for the Dreamcast versions of the games. Supported versions:
-	 - Sonic Adventure (v1.005 - Final)
+Select the base game and the platform, then pick the template using the "Select a Template" dropdown. At the moment the following platforms and games are supported:
+
+ - **PC Templates**:
+	 - Sonic Adventure DX (US 2004 port only, the Steam version is NOT supported)
+	 - SA2 (2012, Steam)
+ - **Dreamcast Templates**:
+	 - Sonic Adventure (v1.005 - NTSC-U Final with animated title screen)
 	 - Sonic Adventure: AutoDemo
 	 - Sonic Adventure 2 (v1.008 - NTSC-J and NTSC-U Final)
 	 - Sonic Adventure 2: The Trial (v1.001)
- - **GC Templates** - These templates are for the Gamecube versions of the games. Supported versions:
+ - **Gamecube Templates**:
 	 - Sonic Adventure DX (Final)
- - **360 Templates** - These templates are for the Xbox 360 versions of the games. 
+	 - Sonic Adventure DX (Preview Prototype)
+	 - Sonic Adventure DX (Review Prototype)
+	 - Sonic Adventure 2: Battle (NTSC-U)
+ - **Xbox 360 Templates** - These templates are for the Xbox 360 versions of the games. 
 	 - Sonic Adventure DX (August 01, 2010 pre-release build)
 
-The reason we have project templates for non-buildable games is for ease of use on ripping assets from those versions of the games. No more fiddling with using batch files or cumbersome UIs.
+**PC templates are the only templates where you can build a mod.** The reason we have project templates for non-buildable games is for ease of use on ripping assets from those versions of the games. No more fiddling with using batch files or cumbersome UIs.
 
 ## Setting up the Template
 For the purpose of this guide, we'll be focusing on making a project for **SADX PC**.
