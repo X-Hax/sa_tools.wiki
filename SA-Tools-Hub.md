@@ -160,7 +160,7 @@ Select the base game and the platform, then pick the template using the "Select 
 	 - Sonic Adventure DX (Preview Prototype)
 	 - Sonic Adventure DX (Review Prototype)
 	 - Sonic Adventure 2: Battle (NTSC-U)
- - **Xbox 360 Templates** - These templates are for the Xbox 360 versions of the games. 
+ - **Xbox 360 Templates**:
 	 - Sonic Adventure DX (August 01, 2010 pre-release build)
 
 **PC templates are the only templates where you can build a mod.** The reason we have project templates for non-buildable games is for ease of use on ripping assets from those versions of the games. No more fiddling with using batch files or cumbersome UIs.
