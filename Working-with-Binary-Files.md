@@ -86,12 +86,12 @@ This is another model format from KATANA SDK. It's used in the following games:
 * SA2 PC
 * SADX (Cream cameo and Chao related models only)
 
-#### GC format (also known as "SA2B" format)
+#### Ginja format (also known as "GC" or "SA2B" format)
 This is a proprietary format used in Billy Hatcher and some other Gamecube titles. It's used in the following games:
 * SA2B
 * SA2 PC
 
-Although this format is called "GC", SADX Gamecube doesn't use it. SA2B and SA2 PC use both Chunk and GC models, as well as Basic models for level collision. In SA2B and SA2PC the levels can also be in the old "SA2" format, which doesn't use GC models, and in the new "SA2B" format, which uses both Chunk and GC models.
+Although this format is sometimes called "GC", SADX Gamecube doesn't use it. SA2B and SA2 PC use both Chunk and Ginja models, as well as Basic models for level collision. In SA2B and SA2PC the levels can also be in the old "SA2" format, which doesn't use Ginja models, and in the new "SA2B" format, which uses both Chunk and Ginja models.
 
 ### Data structures
 #### Model (Attach)
