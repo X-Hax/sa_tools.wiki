@@ -28,10 +28,10 @@ In addition, it can create, edit and generate Dreamcast VMI files, which may be 
     - [Sound Tab](#sound-tab)
     - [Importing and Exporting](#import-and-export)
   - [Additional Notes](#additional-notes)
+  - [VMI Editor](#vmi-editor)
   - [Troubleshooting](#troubleshooting)
   - [Credits](#credits)
   - [SA1 DLC File Format](#sa1-dlc-file-format)
-  - [VMI Editor](#vmi-editor)
 - [Chao Editor](#chao-editor)
 ---
 
