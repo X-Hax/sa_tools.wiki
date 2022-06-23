@@ -1,34 +1,38 @@
-# VMS Editor
-This tool was developed to work with Dreamcast VMS files, specifically those for SA1 at the time of this writing. The tool features three different user modes. Below you'll find sections dedicated to each most and how each one works.
+VMS Editor is a tool that can read and/or modify the data in various VMS files produced by the Dreamcast version of Sonic Adventure. It supports the following data:
+
+| Filename             |  Description     | Relevant Editor |
+|----------------------|------------------|----------------|
+| `SONICADV_000` to `SONICADV_999`  | Events and challenges | DLC Editor |
+| `SONICADV_VM` | Chao Download Data/Chao Adventure | Chao Editor |
+| `SONICADV_ALF`| Chao Garden Save | Chao Editor (reading, conversion to Download Data) |
+| `SONICADV_H00` to `SONICADV_H07` | Upload Data | See below |
+
+#### Upload data:
+| Filename (JP) | Filename (INT) | Description          | Relevant editor          | How to create in the game                                |
+|---------------|----------------------|----------------------|--------------------------|----------------------------------------------------------------------------------|
+| `SONICADV_H00`  | `SONICADV_H07`         | Chao Upload data     | Chao Editor              | Hold Y+A when a Chao is going into the transporter until you hear the ring sound |
+| `SONICADV_H01`  | `SONICADV_H04`         | World Rankings Data  | World Rankings Converter | Hold Y+A on the file select screen until you hear the ring sound                 |
+| `SONICADV_H02`  | `SONICADV_H05`         | Twinkle Circuit Data | Challenge Result Viewer  | Created automatically when you finish the DLC Twinkle Circuit course             |
+| `SONICADV_H03`  | `SONICADV_H06`         | Event Result Data    | Challenge Result Viewer  | Created automatically when you finish a DLC challenge                            |
+
+In addition, it can create, edit and generate Dreamcast VMI files, which may be required to download the VMS files in the Dreamcast browser.
+
 
 ##### Table of Contents
-- [Chao Editor](#chao-editor)
 - [DLC Editor](#dlc-editor)
-  - [VMS File Structure](#vms-file-structure)
+  - [DLC File Structure](#dlc-vms-file-structure)
   - [Using the Editor](#using-the-editor)
     - [Main Tab](#main-tab)
-      - [Icon](#icon)
-      - [About the DLC Field](#about-the-dlc-field)
-      - [Region Locking](#regional-locks)
-      - [Object Editor](#object-editor)
-        - [Object Flags](#object-flags)
-        - [Notes and Tips](#notes-and-tips)
-        - [Soundbank IDs](#soundbank-ids)
     - [Messages Tab](#messages-tab)
     - [Textures Tab](#textures-tab)
     - [Sound Tab](#sound-tab)
     - [Importing and Exporting](#import-and-export)
   - [Additional Notes](#additional-notes)
-- [VMI Editor](#vmi-editor)
-- [Troubleshooting](#troubleshooting)
-- [Credits](#credits)
-- [SA1 DLC File Format](#sa1-dlc-file-format)
-
----
-
-# Chao Editor
-(This tool currently does not have documentation written for it.)
-
+  - [Troubleshooting](#troubleshooting)
+  - [Credits](#credits)
+  - [SA1 DLC File Format](#sa1-dlc-file-format)
+  - [VMI Editor](#vmi-editor)
+- [Chao Editor](#chao-editor)
 ---
 
 # DLC Editor
@@ -37,7 +41,7 @@ This tool lets you edit and create your own downloadable content for Sonic Adven
 
 The easiest way to get started is to open the VMS file of [any official DLC](https://dreamcastlive.net/sonic-adventure-dlc/) or [Tikal's Challenge DLC](http://dcmods.unreliable.network/owncloud/data/PiKeyAr/files/Various/TikalDLC.7z), change it the way you want and save it as a new VMS file.
 
-## VMS file structure
+## DLC VMS file structure
 
 A VMS file with SA1 DLC contains the following sections: 
 1. A general header common for all VMS files;
@@ -304,3 +308,6 @@ For nerds here's an overview of SA1 DLC structures:
  *	4	Europe
  *	7	All regions
 ```
+---
+# Chao Editor
+(This tool currently does not have documentation written for it.)
