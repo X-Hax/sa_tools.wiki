@@ -32,3 +32,7 @@ You can export the edited data as Chao Download Data or as a Chao Adventure file
 
 # Notes
 - A Chao's name can contain up to 8 characters. Latin letters, katakana and the following characters can be used:  `。`, `♥`, `～`, `♀`, `♂`, `♪`, `…`, `＼`, `〇`.
+
+# Credits
+- [Tyro’s notes](https://chao-island.com/guides/chao-hacking/hacking-dc/sonic-adventure) - the first source on SA1 Chao data
+- UltimaNumber - information and advice on reading SA1 Chao data
