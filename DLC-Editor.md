@@ -179,6 +179,8 @@ If the file is imported successfully but the game doesn't load the DLC, check th
 2. Make sure you aren't uploading an unencrypted file to the VMU. `Encrypt VMS files` in the `Edit` menu must be checked before you save the file.
 3. Check region and character locks.
 
+If the result file is not created on the VMU upon completing the challenge, make sure your Dreamcast has the browser settings configured.
+
 # Credits
 **Sappharad**: providing C# code to decrypt VMS files and cracking the DLC checksum
 
