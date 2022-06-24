@@ -10,7 +10,7 @@ VMS Editor is a tool that can read and/or modify the data in various VMS files p
 #### Upload data:
 | Filename (JP) | Filename (INT) | Description          | Relevant editor          | How to create in the game                                |
 |---------------|----------------------|----------------------|--------------------------|----------------------------------------------------------------------------------|
-| `SONICADV_H00`  | `SONICADV_H07`         | Chao Upload data     | Chao Editor              | Hold Y+A when a Chao is going into the transporter until you hear the ring sound |
+| `SONICADV_H00`  | `SONICADV_H07`         | Chao Upload Data     | Chao Editor              | Hold Y+A when a Chao is going into the transporter until you hear the ring sound |
 | `SONICADV_H01`  | `SONICADV_H04`         | World Rankings Data  | World Rankings Converter | Hold Y+A on the file select screen until you hear the ring sound                 |
 | `SONICADV_H02`  | `SONICADV_H05`         | Twinkle Circuit Data | Challenge Result Viewer  | Created automatically when you finish the DLC Twinkle Circuit course             |
 | `SONICADV_H03`  | `SONICADV_H06`         | Event Result Data    | Challenge Result Viewer  | Created automatically when you finish a DLC challenge                            |
