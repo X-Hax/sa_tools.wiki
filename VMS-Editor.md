@@ -31,7 +31,7 @@ This tool also has an [editor for Dreamcast VMI files](#vmi-editor), which may b
 ## Program Mode Selector
 ![Program Mode Selector](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/programmode.png)
 
-This window lets you open a specific editor manually or auto-detect the data by file contents and open the relevant editor automatically.
+This window lets you open a specific editor manually or auto-detect the data by file contents and open the relevant editor automatically. It also has additional tools to decode and decrypt/encrypt DLC and Upload data.
 
 ## VMI Editor
 
