@@ -8,10 +8,10 @@ The Chao Editor lets you view and edit Chao in various VMU files in Sonic Advent
 | SONICADV_H00 | Chao Upload Data (JP)             | Created in the Japanese version of SA1 when you press Y+A when the Chao goes into the VMU transporter. At the moment this file can only be imported, not edited.                                                                                                                                                                                                                                                     |
 | SONICADV_H07 | Chao Upload Data (US)             | Created in the US, EU and International versions of SA1 when you press Y+A when the Chao goes into the VMU transporter. At the moment this file can only be imported, not edited.                                                                                                                                                                                                                                     |
 
-# Chao Data location
+# Chao Data Location
 In the files listed above, Chao data is stored at different locations and in different ways.
 - In the Garden Save file, Chao data starts at 0x800. There can be up to 24 data entries.
-- In Chao Adventure and Download Data, Chao data begins 1 byte after the `CHAO ACCEPT` string. There can be two data entries: a Chao and an Egg.
+- In Chao Adventure and Download Data, two Chao data pointers (2 bytes) are located after the `CHAO ACCEPT` string. There can be two data entries: a Chao and an Egg. The first entry in Download Data is located at 0x800.
 - In Chao Upload Data, Chao data is encrypted and stored as a Base64 string in the `chaodata` field of the HTML page embedded in the VMS file. The tool extracts and decrypts this data automatically. There can be only one data entry.
 
 # Using the Editor
@@ -32,3 +32,7 @@ You can export the edited data as Chao Download Data or as a Chao Adventure file
 
 # Notes
 - A Chao's name can contain up to 8 characters. Latin letters, katakana and the following characters can be used:  `。`, `♥`, `～`, `♀`, `♂`, `♪`, `…`, `＼`, `〇`.
+
+# Credits
+- [Tyro’s notes](https://chao-island.com/guides/chao-hacking/hacking-dc/sonic-adventure) - the first source on SA1 Chao data
+- UltimaNumber - information and advice on reading SA1 Chao data
