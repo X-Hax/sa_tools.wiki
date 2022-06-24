@@ -8,7 +8,7 @@ The Chao Editor lets you view and edit Chao in various VMU files in Sonic Advent
 | SONICADV_H00 | Chao Upload Data (JP)             | Created in the Japanese version of SA1 when you press Y+A when the Chao goes into the VMU transporter. At the moment this file can only be imported, not edited.                                                                                                                                                                                                                                                     |
 | SONICADV_H07 | Chao Upload Data (US)             | Created in the US, EU and International versions of SA1 when you press Y+A when the Chao goes into the VMU transporter. At the moment this file can only be imported, not edited.                                                                                                                                                                                                                                     |
 
-# Chao Data location
+# Chao Data Location
 In the files listed above, Chao data is stored at different locations and in different ways.
 - In the Garden Save file, Chao data starts at 0x800. There can be up to 24 data entries.
 - In Chao Adventure and Download Data, two Chao data pointers (2 bytes) are located after the `CHAO ACCEPT` string. There can be two data entries: a Chao and an Egg. The first entry in Download Data is located at 0x800.
