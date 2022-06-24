@@ -8,12 +8,12 @@
 - [SALVL](SALVL)
 - [PL Tool](PL-Tool)
 - [VMS Editor](VMS-Editor)
-  - [Supported Files](#supported-files)
-  - [Chao Editor](https://github.com/X-Hax/sa_tools/wiki/Chao-Editor)
-  - [DLC Editor](https://github.com/X-Hax/sa_tools/wiki/DLC-Editor)
-  - [VMI Editor](#vmi-editor)
-  - [Challenge Result Viewer](https://github.com/X-Hax/sa_tools/wiki/Challenge-Result-Viewer)
-  - [World Rankings Converter](https://github.com/X-Hax/sa_tools/wiki/World-Rankings-Converter)
+  - [Supported Files](VMS-Editor#supported-files)
+  - [Chao Editor](Chao-Editor)
+  - [DLC Editor](DLC-Editor)
+  - [VMI Editor](VMS-Editor#vmi-editor)
+  - [Challenge Result Viewer](Challenge-Result-Viewer)
+  - [World Rankings Converter](World-Rankings-Converter)
 
 ## **General Help**
 - [System Requirements](System-Requirements)
