@@ -1,5 +1,22 @@
 PL Tool is an editor for Sonic Adventure lighting files (PL and SL files).
 
+# Table of Contents
+- [Overview of the SA1 Lighting System](#overview-of-the-sa1-lighting-system)
+  - [Palette Lighting](#palette-lighting)
+    - [Brightness Index Calculation](#brightness-index-calculation)
+    - [Diffuse and Specular Lighting](#diffuse-and-specular-lighting)
+    - [Palette Selection](#palette-selection)
+    - [List of PL Files](#list-of-pl-files)
+  - [SL Files](#sl-files)
+  - [Ninja Lights](#ninja-lights)
+- [Using the Editor](#using-the-editor)
+  - [Palette List](#palette-list)
+    - [Create Gradient](#create-gradient)
+    - [Generate Gradient (SADX Preview)](#generate-gradient-sadx-preview)
+  - [Color Selector](#color-selector)
+  - [Menu Bar](#menu-bar)
+  - [SL Editor](#sl-editor)
+
 # Overview of the SA1 Lighting System
 The Dreamcast version of Sonic Adventure has a lighting system (referred to internally as "LANTERN") that consists of two modes:
 
