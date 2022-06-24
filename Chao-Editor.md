@@ -11,7 +11,7 @@ The Chao Editor lets you view and edit Chao in various VMU files in Sonic Advent
 # Chao Data location
 In the files listed above, Chao data is stored at different locations and in different ways.
 - In the Garden Save file, Chao data starts at 0x800. There can be up to 24 data entries.
-- In Chao Adventure and Download Data, Chao data begins 1 byte after the `CHAO ACCEPT` string. There can be two data entries: a Chao and an Egg.
+- In Chao Adventure and Download Data, two Chao data pointers (2 bytes) are located after the `CHAO ACCEPT` string. There can be two data entries: a Chao and an Egg. The first entry is usually located at 0x800.
 - In Chao Upload Data, Chao data is encrypted and stored as a Base64 string in the `chaodata` field of the HTML page embedded in the VMS file. The tool extracts and decrypts this data automatically. There can be only one data entry.
 
 # Using the Editor
