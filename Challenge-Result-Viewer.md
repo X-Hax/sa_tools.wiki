@@ -1,4 +1,4 @@
-This tool can display the results stored in Sonic Adventure Cart and Event Result upload data. At the moment you cannot create or modify challenge result files themselves.
+This tool can display the results stored in Sonic Adventure Cart and Event Result upload data. At the moment you cannot create or modify Challenge Result files themselves.
 
 # Challenge Result VMS File Structure
 A Challenge Result VMS file contains the following sections:
