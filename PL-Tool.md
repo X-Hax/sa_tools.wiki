@@ -23,7 +23,9 @@ The Dreamcast version of Sonic Adventure has a lighting system (referred to inte
 1) Palette lighting using 256-color palettes.
 2) Lights set up by the Dreamcast's Ninja library.
 
-Lighting information for each level is stored in a pair of files: the PL file (PL*.BIN) contains the palettes, and the SL file (SL*.bin) contains light direction and data for setting up Ninja lights. The [Lantern Engine mod](https://github.com/michael-fadely/sadx-dc-lighting) for Sonic Adventure DX PC is a reimplementation of this system for the PC port of SADX.
+Lighting information for each level is stored in a pair of files: the PL file (PL*.BIN) contains the palettes, and the SL file (SL*.bin) contains light direction and data for setting up Ninja lights.
+
+The [Lantern Engine mod](https://github.com/michael-fadely/sadx-dc-lighting) for Sonic Adventure DX PC is a reimplementation of palette lighting for the PC port of SADX. At the moment it does not implement the Ninja lights.
 
 ## Palette Lighting
 
@@ -81,8 +83,8 @@ In the Dreamcast version of SA1, if a mesh in a model has a material with the "i
 There are cases when the game blends between different palettes for some special effects:
 
 - The Past fire effect blends between Diffuse 4/Specular 4 (which are used in place of Diffuse 0/Specular 0 for the level/object light type) and Diffuse 5/Specular 5. The Lantern Engine mod blends between Diffuse 0/Specular 0 and Diffuse 5/Specular 5 instead, which are identical to Diffuse 0/Specular 0 in the PL file anyway.
-- Sky Deck Acts 1 and 2 blend between palettes in PL_60B.BIN and PL_61.BIN. PL_60B is used normally, and PL_61B is used when the Egg Carrier descends into the clouds.
-- The Egg Viper boss fight blends palettes in PL_M0B.BIN with specific colors (white, red and cyan).
+- Sky Deck Acts 1 and 2 blend between palettes in `PL_60B.BIN` and `PL_61.BIN`. `PL_60B` is used normally, and `PL_61B` is used when the Egg Carrier descends into the clouds.
+- The Egg Viper boss fight blends palettes in `PL_M0B.BIN` with specific colors (white, red and cyan).
 - In Casinopolis Act 1, when Sonic goes to pinball areas the character specular palette blends with white, making character lighting brighter as Sonic is floating before getting teleported to the pinball field.
 
 Here is a simple example of palette selection based on Emerald Coast. Color-coded specular palettes are used to tell which light type is being used by the model:
