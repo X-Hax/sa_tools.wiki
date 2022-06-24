@@ -211,6 +211,8 @@ There are three types of lights used for non-palettized models in the game:
 ## Palette List
 PLTool's main window lists diffuse and specular palettes in the PL file. Click the palette to select it. Right click a palette for a list of options to edit it. You can create palettes with sliders like gradients in Photoshop, generate them like in the Preview prototype of SADX, fill them with a specific color (or a combination of colors), import and export palettes as PNG files, as well as copy and paste them. The `B` palette pair is not stored in the PL file and can be used for backing up palettes before editing them.
 
+* Note: Color Alpha is ignored in the game.
+
 ### Create Gradient
 ![Create Gradient](https://github.com/sonicretro/sa_tools/wiki/images/PLTool/creategrad.png)
 
@@ -219,6 +221,31 @@ This window lets you create gradients from four colors and an ambient color. Cli
 ### Generate Gradient (SADX Preview)
 ![Generate Gradient SADX Preview](https://github.com/sonicretro/sa_tools/wiki/images/PLTool/gengrad.png)
 
-The [SADX Preview prototype](https://hiddenpalace.org/Sonic_Adventure_DX_(Preview_prototype))
+The [SADX Preview prototype](https://hiddenpalace.org/Sonic_Adventure_DX_(Preview_prototype)) has a debug menu that creates gradients. This feature is recreated in PL Tool. The gradients are generated using the following formula:
+
+`Result = Ambient + CO1 * Pow((1 - Index / 256), CO1Pow / 100.0) + CO2 * Pow((Index / 256), CO2Pow / 100)`
+
+- Ambient is the Ambient color R/G/B.
+- CO1 is Color 1 R/G/B.
+- CO2 is Color 2 R/G/B.
+- CO1Pow and CO2Pow are Color 1 and Color 2 power values respectively.
+- Index is the color index in the gradient (0 to 255).
+
 ## Color Selector
-The trackbar is used to 
+The trackbar is used to select a specific color in the palette. Its index and R/G/B values are shown on the right side of the status bar. Click the small colored box in the status bar to edit the color.
+
+* Note: Color Alpha is ignored in the game.
+
+## Menu bar
+- The **File** menu lets you import or export the entire palette list as a single PNG file.
+- The **Options** menu lets you set a background color for the editor to make it easier to work with light or dark palettes.
+- The **Level Select** menu allows you to locate the PL file by selecting a stage. If you have opened a PL file previously, the tool will look for PL files in the same folder without an open file dialog.
+- The **Format** menu allows you to toggle the Endianness of PL and SL files. Leave it on Dreamcast for the Lantern Engine mod.
+- The **Tools** menu opens the editor for SL files (see below).
+
+## SL Editor
+The SL Editor lets you edit light direction and Ninja Lights configuration.
+![SL Editor](https://github.com/sonicretro/sa_tools/wiki/images/PLTool/sleditor.png)
+- The Environment Data box has the parameters for the Ninja lights. You can click the color box to select the color.
+- The Light Direction box has light rotation Y and Z values. These are used to rotate the default light direction vector. This light direction is used by palette lights and Ninja lights except the DIR light which has a hardcoded light direction.
+- The Free/Slave Data box has additional lighting data. This data doesn't seem to be used by the game. It may be left over from the Saturn because a menu with similar data was found in a [Burning Rangers prototype](https://hiddenpalace.org/News/Angels_with_Burning_Hearts:_Burning_Rangers_Prototype).
