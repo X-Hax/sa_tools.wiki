@@ -102,8 +102,7 @@ The game uses the following soundbank IDs:
 - **8**: Extra sounds and music in SA1 DLCs (does not exist in SADX)
 - **15**: Music and voices
 
-At the moment there is no list of sound effect IDs, although the headers in the SADX disassembly or the [SADX Debug Mode](https://github.com/PiKeyAr/sadx-debug-mode) mod can be helpful.
-
+There is a [list of sound effect IDs](https://github.com/X-Hax/SADXModdingGuide/wiki/List-of-Sound-Effects) for SADX, which is the same as SA1 for the most part.
 
 ### Messages tab
 ![Messages tab](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_message.png)
@@ -123,7 +122,7 @@ The tool can import PVM files created with Texture Editor or ArchiveTool.
 The tool can import and export Dreamcast Multi-Unit (MLT) files. 
 
 - The soundbank in the MLT file is loaded as Bank 8 in the game. 
-- At the moment SA Tools cannot edit MLT files, although you can extract some information from them using the [command line tools](https://github.com/sonicretro/sa_tools/wiki/Using-Command-Line-Tools).
+- At the moment SA Tools cannot edit MLT files, although you can extract some information from them using the MLTExtract command line tool on the [SA Tools Research repo](https://github.com/X-Hax/sa_tools_research).
 
 ### Import and export
 
