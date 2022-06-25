@@ -1,7 +1,7 @@
 This tool lets you edit and create your own downloadable content for Sonic Adventure on the Dreamcast. The DLCs created with this tool can be played on real Dreamcast hardware without hacking the base game.
 
 # Table of Contents
-  - [DLC File Structure](#dlc-vms-file-structure)
+  - [DLC VMS File Structure](#dlc-vms-file-structure)
   - [Using the Editor](#using-the-editor)
     - [Main Tab](#main-tab)
     - [Messages Tab](#messages-tab)
@@ -14,7 +14,7 @@ This tool lets you edit and create your own downloadable content for Sonic Adven
   - [SA1 DLC File Format](#sa1-dlc-file-format)
 ---
 
-# DLC VMS file structure
+# DLC VMS File Structure
 
 A VMS file with SA1 DLC contains the following sections: 
 1. A general header common for all VMS files;
@@ -24,10 +24,10 @@ A VMS file with SA1 DLC contains the following sections:
 5. (Optional) An MLT file containing sequenced sound effects or music;
 6. A PRS-compressed binary containing a model in the Ninja Basic format.
 
-# Using the editor
+# Using the Editor
 The easiest way to get started is to open the VMS file of [any official DLC](https://dreamcastlive.net/sonic-adventure-dlc/) or [Tikal's Challenge DLC](http://dcmods.unreliable.network/owncloud/data/PiKeyAr/files/Various/TikalDLC.7z), change it the way you want and save it as a new VMS file.
 
-## Main tab
+## Main Tab
 ![Main tab](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_main.png)
 
 Here you can change header information, set DLC regional and character locks and access the item table.
@@ -63,7 +63,7 @@ The behavior of the locks is as follows:
 
 This editor lets you change the item table.
 
-#### Object flags
+#### Object Flags
 `Solid` - Enable collision.
 
 `Play Sound` - Play a sound when the object is triggered.
@@ -80,7 +80,7 @@ This editor lets you change the item table.
 
 `Challenge Start` - Use the object to start the timer.
 
-#### Notes and tips
+#### Notes and Tips
 - An object cannot have both `Play Sound` and `Change Level` flags at the same time.
 - The `Texture` field sets texture ID on the sprite or the first material of the model.
 - For `Timer` objects, the `ID/Time/Total` field stores the number of objects to collect.
@@ -102,30 +102,29 @@ The game uses the following soundbank IDs:
 - **8**: Extra sounds and music in SA1 DLCs (does not exist in SADX)
 - **15**: Music and voices
 
-At the moment there is no list of sound effect IDs, although the headers in the SADX disassembly or the [SADX Debug Mode](https://github.com/PiKeyAr/sadx-debug-mode) mod can be helpful.
+There is a [list of sound effect IDs](https://github.com/X-Hax/SADXModdingGuide/wiki/List-of-Sound-Effects) for SADX, which is the same as SA1 for the most part.
 
-
-### Messages tab
+### Messages Tab
 ![Messages tab](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_message.png)
 
 Text strings must be 64 characters long or less. Japanese strings must be 32 characters or less. Use TAB (actual tabulation) for text centering.
 
-### Textures tab 
+### Textures Tab 
 ![Textures tab](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_texture.png)
 
 The tool can import PVM files created with Texture Editor or ArchiveTool. 
 - To save space, use as few textures as possible and compress them using the VQ4 PVR format. You can save textures in this format using the PVR plugin for Photoshop.
 - You can also squish rectangular textures into squares for use with rectangular banners. Use the `Rectangle` checkbox to preview them in stretched mode.
  
-### Sound tab 
+### Sound Tab 
 ![Sound tab](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_sound.png)
 
 The tool can import and export Dreamcast Multi-Unit (MLT) files. 
 
 - The soundbank in the MLT file is loaded as Bank 8 in the game. 
-- At the moment SA Tools cannot edit MLT files, although you can extract some information from them using the [command line tools](https://github.com/sonicretro/sa_tools/wiki/Using-Command-Line-Tools).
+- At the moment SA Tools cannot edit MLT files, although you can extract some information from them using the MLTExtract command line tool on the [SA Tools Research repo](https://github.com/X-Hax/sa_tools_research).
 
-### Import and export
+### Import and Export
 
 The `Export` option in the `File` menu lets you export the VMS file as a folder that can be loaded by the Dreamcast DLC mod in the PC version of SADX. The `Import` option allows to load exported data back into the editor.
 

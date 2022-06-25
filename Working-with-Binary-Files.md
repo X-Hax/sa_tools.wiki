@@ -108,6 +108,4 @@ This is `NJS_ACTION` from Katana SDK. It consists of a pointer to an `NJS_OBJECT
 
 ## Finding assets in binary files when the address is unknown
 
-If you know the binary key but don't know the address of the asset you're looking for, you can use the Object Scanner in command line tools to scan the binary file and extract assets from it. 
-
-[Example usage](https://github.com/kellsnc/sadx-modding-guide/wiki/Finding-models#finding-models-in-the-dreamcast-version---using-the-object-scanner)
+If you know the binary key but don't know the address of the asset you're looking for, you can use the Scanner in [Data Toolbox](https://github.com/X-Hax/sa_tools/wiki/Data-Toolbox#scanner) to scan the binary file and extract assets from it. 
