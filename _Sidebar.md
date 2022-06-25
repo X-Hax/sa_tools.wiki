@@ -6,6 +6,7 @@
   - [Building A Mod](SA-Tools-Hub#building-a-mod)
 - [SAMDL](SAMDL)
 - [SALVL](SALVL)
+- [Data Toolbox](Data-Toolbox)
 - [PL Tool](PL-Tool)
 - [VMS Editor](VMS-Editor)
   - [Supported Files](VMS-Editor#supported-files)
