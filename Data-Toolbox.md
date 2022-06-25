@@ -1,5 +1,16 @@
 Data Toolbox is a set of tools to work with [binary files](https://github.com/X-Hax/sa_tools/wiki/Working-with-Binary-Files).
 
+# Table of Contents
+- [Using Data Toolbox](#using-data-toolbox)
+  - [Binary Data Extractor](#binary-data-extractor)
+  - [Struct Converter](#struct-converter)
+  - [Split](#split)
+  - [SplitMDL](#splitmdl)
+  - [Scanner](#scanner)
+- [Data Locations](#data-locations)
+  - [Model Locations in SADX (PC, 2004)](#model-locations-in-sadx-pc-2004)
+  - [Model Locations in SA1 (Dreamcast)](#model-locations-in-sa1-dreamcast)
+
 # Using Data Toolbox
 The main window has a tab cotrol. Each tab is a different tool. The following settings are shared across multiple tools:
 - Offset/Data Offset is the number of bytes trimmed from the beginning of the binary file. At the moment it is only needed for the X360 version, where the offset is 0xC800.
@@ -7,16 +18,22 @@ The main window has a tab cotrol. Each tab is a different tool. The following se
 
 ## Binary Data Extractor
 This tool lets you extract a single data item (level, model or action) from a binary file.
+
 ![Binary Data Extractor](https://github.com/sonicretro/sa_tools/wiki/images/DataToolbox/binary.png)
+
 - Address is the location of the item in the file. The Memory Address checkbox lets you use the memory pointer (key + actual address in the file) instead.
 
 ## Struct Converter
 This tool lets you convert levels, models and animations to C structs. Models and animations can also be exported as Ninja ASCII, and animations can be exported as JSON. You can use drag-and-drop to add files to the list.
+
 ![Struct Converter](https://github.com/sonicretro/sa_tools/wiki/images/DataToolbox/struct.png)
+
 
 ## Split
 This tool lets you extract data from a single binary file based on a template supplied with SA Tools. Select the base template and add files to split. You can use drag-and-drop to add files to the list.
+
 ![Split](https://github.com/sonicretro/sa_tools/wiki/images/DataToolbox/split.png)
+
 - The Labels combo box lets you configure labels in SAModel files:
 1) Address-based labels will name items by their address, e.g. `object_0014AC3C` for an `NJS_OBJECT` located at 0x0014AC3C.
 2) Full labels will name items using a label database. We have labels for the X360 prototype (`SonicApp.exe` only) and partial labels for `sonic.exe` in the 2004 PC port. When labels aren't found in the database, address-based labels will be used instead.
@@ -24,10 +41,12 @@ This tool lets you extract data from a single binary file based on a template su
 
 ## SplitMDL
 This tool lets you extract data from SA2/SA2B *MDL and *MTN files.
+
 ![SplitMDL](https://github.com/sonicretro/sa_tools/wiki/images/DataToolbox/splitmdl.png)
 
 ## Scanner
 This tool lets you scan through a binary file to find different types of data in them.
+
 ![Scanner](https://github.com/sonicretro/sa_tools/wiki/images/DataToolbox/scan.png)
 
 - The `Base Game` combo box sets game-specific settings such as landtable format, reversed color order for SADX Gamecube or Endianness.
