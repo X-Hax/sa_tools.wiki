@@ -65,7 +65,7 @@ Below you will find a general overview for all tools included in the SA Tools pa
 ### Data Toolbox
 **Filename:** ```SA Tools/tools/Datatoolbox.exe```\
 **Description:** General use "toolbox" for extracting assets, converting files to C code, or splitting data using the split mapping or SA2 Model/Motion archives.\
-**Usage:** TBD
+**[Usage Guide](Data-Toolbox)**
 
 ### PL Tool
 **Filename:** ```SA Tools/tools/PLTool.exe```\
