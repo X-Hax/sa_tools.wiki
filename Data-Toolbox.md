@@ -28,7 +28,7 @@ This tool lets you extract data from SA2/SA2B *MDL and *MTN files.
 
 ## Scanner
 This tool lets you scan through a binary file to find different types of data in them.
-![Scanner](https://github.com/sonicretro/sa_tools/wiki/images/DataToolbox/scanner.png)
+![Scanner](https://github.com/sonicretro/sa_tools/wiki/images/DataToolbox/scan.png)
 
 - The `Base Game` combo box sets game-specific settings such as landtable format, reversed color order for SADX Gamecube or Endianness.
 - `Start Address` and `End Address` can be used if you want to scan a specific section in the file.
