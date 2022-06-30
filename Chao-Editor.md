@@ -31,7 +31,7 @@ The panel on the left lists all Chao data entries in the file currently opened. 
 You can export the edited data as Chao Download Data or as a Chao Adventure file. Only one Chao and one Egg can be exported per file. Save the file as `SONICADV_VM.VMS` and place it on the memory card to make the Chao visible to the VMU Transporter in SA1. If you exported it as Chao Adventure data, you can also play Chao Adventure on the VMU.
 
 # Notes
-- A Chao's name can contain up to 8 characters. Latin letters, katakana and the following characters can be used:  `。`, `♥`, `～`, `♀`, `♂`, `♪`, `…`, `＼`, `〇`.
+- A Chao's name can contain up to 8 characters. Latin letters, katakana and the following characters can be used:  `。`, `♥`, `～`, `♀`, `♂`, `♪`, `…`, `＼`, `〇`. Only uppercase Latin letters can be used. The editor will automatically convert lowercase characters to uppercase.
 
 # Credits
 - [Tyro’s notes](https://chao-island.com/guides/chao-hacking/hacking-dc/sonic-adventure) - the first source on SA1 Chao data
