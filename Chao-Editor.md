@@ -26,9 +26,9 @@ The panel on the left lists all Chao data entries in the file currently opened. 
 - The **Inventory and Abilities** tab contains information on fruits the Chao has and its skills learned from animals.
 - The **Bonds** tab lets you change how much the Chao likes a particular character.
 - The **Memories** tab shows data on the Chao's interaction with other Chao. It doesn't seem to be functional ingame.
-- The **Chao Race** tab lets you edit Chao Race records and the jewels won in Chao Race.
+- The **Chao Race** tab lets you edit a Chao's personal race records and jewels won in the races, as well as garden race records.
 
-You can export the edited data as a regular garden save, Chao Download Data or as a Chao Adventure file. 
+You can save the edited data as a regular Garden Save, Chao Download Data or as a Chao Adventure file. 
 - Garden Save: Save the file as `SONICADV_ALF.VMS` and place it on the memory card.
 - Chao Adventure or Chao Download: Save the file as `SONICADV_VM.VMS` and place it on the memory card to make the Chao visible to the VMU Transporter in SA1. Only one Chao and one Egg can be exported per file. If you exported Chao Adventure data, you can also play Chao Adventure on the VMU.
 
@@ -37,4 +37,5 @@ You can export the edited data as a regular garden save, Chao Download Data or a
 
 # Credits
 - [Tyro’s notes](https://chao-island.com/guides/chao-hacking/hacking-dc/sonic-adventure) - the first source on SA1 Chao data
+- Exant - help in various areas
 - UltimaNumber - information and advice on reading SA1 Chao data
