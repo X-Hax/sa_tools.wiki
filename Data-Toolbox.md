@@ -30,14 +30,14 @@ This tool lets you convert levels, models and animations to C structs. Models an
 
 
 ## Split
-This tool lets you extract data from a single binary file based on a template supplied with SA Tools. Select the base template and add files to split. You can use drag-and-drop to add files to the list.
+This tool lets you extract data from binary files based on a template supplied with SA Tools. Select the base template and add files to split. You can use drag-and-drop to add files to the list.
 
 ![Split](https://github.com/sonicretro/sa_tools/wiki/images/DataToolbox/split.png)
 
 - The Labels combo box lets you configure labels in SAModel files:
-1) Address-based labels will name items by their address, e.g. `object_0014AC3C` for an `NJS_OBJECT` located at 0x0014AC3C.
-2) Full labels will name items using a label database. We have labels for the X360 prototype (`SonicApp.exe` only) and partial labels for `sonic.exe` in the 2004 PC port. When labels aren't found in the database, address-based labels will be used instead.
-3) No labels will strip all metadata from the files. This will reduce their size but item names will be based on the item's location in the model file, not the original binary file.
+1) `Address-based` will name items by their address, e.g. `object_0014AC3C` for an `NJS_OBJECT` located at 0x0014AC3C.
+2) `Full labels` will name items using a label database. We have labels for the X360 prototype (`SonicApp.exe` only) and partial labels for `sonic.exe` in the 2004 PC port. When labels aren't found in the database, address-based labels will be used instead.
+3) `No labels` will strip all metadata from the files. This will reduce their size but item names will be based on the item's location in the model file, not the original binary file.
 
 ## SplitMDL
 This tool lets you extract data from SA2/SA2B *MDL and *MTN files.
@@ -45,7 +45,7 @@ This tool lets you extract data from SA2/SA2B *MDL and *MTN files.
 ![SplitMDL](https://github.com/sonicretro/sa_tools/wiki/images/DataToolbox/splitmdl.png)
 
 ## Scanner
-This tool lets you scan through a binary file to find different types of data in them.
+This tool lets you scan through a binary file to find different types of data in it.
 
 ![Scanner](https://github.com/sonicretro/sa_tools/wiki/images/DataToolbox/scan.png)
 
