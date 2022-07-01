@@ -39,7 +39,7 @@ The icon must be a 32x32 bitmap. It's recommended to prepare a 16-color image fo
 
 For the game to recognize the DLC, its filename on the memory card should be `SONICADV_XXX`, where `XXX` is a 3-digit number unique to each DLC. IDs 0-199 are reserved for Japan-only DLCs. If you use a number lower than 200 for the ID, the game will only display messages in Japanese.
 
-Apart from the filename, DLC ID can also stored in the VMS file itself. If the DLC sets up a challenge with a timer, the DLC ID is saved in the upload data produced by the game. The `DLC ID` field in this tool sets both the filename and the field in the file.
+Apart from the filename, DLC ID can also be stored in the VMS file itself. If the DLC sets up a challenge with a timer, the DLC ID is saved in the upload data produced by the game. The `DLC ID` field in this tool sets both the filename and the field in the file.
 
 ### Regional locks
 
