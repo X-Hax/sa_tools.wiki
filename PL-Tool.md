@@ -20,7 +20,7 @@ PL Tool is an editor for Sonic Adventure lighting files (PL and SL files).
 # Overview of the SA1 Lighting System
 The Dreamcast version of Sonic Adventure has a lighting system (referred to internally as "LANTERN") that consists of two modes:
 
-1) Palette lighting using 256-color palettes.
+1) Palette lighting using a series of 256-color palettes.
 2) Lights set up by the Dreamcast's Ninja library.
 
 Lighting information for each level is stored in a pair of files: the PL file (PL*.BIN) contains the palettes, and the SL file (SL*.bin) contains light direction and data for setting up Ninja lights.
@@ -39,12 +39,18 @@ The result is multiplied by 255 to get the color index in the palette. If we vis
 ![Brightness Index](https://github.com/sonicretro/sa_tools/wiki/images/PLTool/brightness.png)
 
 ### Diffuse and Specular Lighting
-LANTERN palettes are applied in pairs to create diffuse and specular lighting. Diffuse color is the color that is calculated by multiplying the texture's color with the color in the diffuse palette. It works like the "Multiply" blending mode in Photoshop. Specular color is additive, so it works like the "Add" blending mode. Making the diffuse color brighter makes the result closer to the original texture's color. Making the specular color brighter adds to the brightness of the resulting color directly, so white diffuse + black specular is effectively the same as not applying any lighting at all, and white specular would make the vertex completely white regardless of the texture and diffuse color. Normally diffuse lighting is used to give the entire model or area a "base" color, while specular lighting is used to add gloss.
+LANTERN palettes are applied in pairs to create diffuse and specular lighting. 
+
+* Diffuse color is the color that is calculated by multiplying the original color with the color in the diffuse palette. It works like the "Multiply" blending mode in Photoshop. 
+
+* Specular color is additive, so it works like the "Add" blending mode in Photoshop.
+
+Making the diffuse color brighter makes the result closer to the original texture's color. Making the specular color brighter adds to the brightness of the resulting color directly, so white diffuse + black specular is effectively the same as not applying any lighting at all, and white specular would make the vertex completely white regardless of the texture and diffuse color. Normally diffuse lighting is used to give the entire model or area a "base" color, while specular lighting is used to add gloss.
 
 ![Diffuse and Specular Palettes](https://github.com/sonicretro/sa_tools/wiki/images/PLTool/palettesample.png)
 
 ### Palette Selection
-The PL file can store up to 8 pairs of diffuse/specular palettes. There are several variables the game relies on to select which palettes to apply to a specific model:
+The PL file can store up to eight pairs of diffuse/specular palettes, although only up to six pairs are used normally. There are several variables the game relies on to select which palettes to apply to a specific model:
 
 **1. Light type**
 
@@ -80,18 +86,22 @@ In the Dreamcast version of SA1, if a mesh in a model has a material with the "i
 
 **4. Palette blending**
 
-There are cases when the game blends between different palettes for some special effects:
+There are cases when the game swaps or mixes different palettes for some special effects:
 
-- The Past fire effect blends between Diffuse 4/Specular 4 (which are used in place of Diffuse 0/Specular 0 for the level/object light type) and Diffuse 5/Specular 5. The Lantern Engine mod blends between Diffuse 0/Specular 0 and Diffuse 5/Specular 5 instead, which are identical to Diffuse 0/Specular 0 in the PL file anyway.
-- Sky Deck Acts 1 and 2 blend between palettes in `PL_60B.BIN` and `PL_61.BIN`. `PL_60B` is used normally, and `PL_61B` is used when the Egg Carrier descends into the clouds.
+- The Past fire effect creates the level/object palettes (Diffuse 0/Specular 0) by mixing Diffuse 4/Specular 4 and Diffuse 5/Specular 5 using a blending coefficient. The Lantern Engine mod blends between Diffuse 0/Specular 0 and Diffuse 5/Specular 5 instead, which are identical to Diffuse 0/Specular 0 in the PL file anyway.
+- Sky Deck Acts 1 and 2 swap palettes when the Egg Carrier changes altitude. Palettes in `PL_60B` are used normally, and palettes from `PL_61B` are used when the Egg Carrier descends into the clouds. While the original game only swaps the palettes, the Lantern Engine mod actually blends between them.
 - The Egg Viper boss fight blends palettes in `PL_M0B.BIN` with specific colors (white, red and cyan).
 - In Casinopolis Act 1, when Sonic goes to pinball areas the character specular palette blends with white, making character lighting brighter as Sonic is floating before getting teleported to the pinball field.
 
+
+**5. Palette selection example**
+
 Here is a simple example of palette selection based on Emerald Coast. Color-coded specular palettes are used to tell which light type is being used by the model:
 
-![Palette Mask](https://github.com/sonicretro/sa_tools/wiki/images/PLTool/mask_test.png)
-
 ![Palette Mask Test](https://github.com/sonicretro/sa_tools/wiki/images/PLTool/mask_edit.png)
+
+
+![Palette Mask](https://github.com/sonicretro/sa_tools/wiki/images/PLTool/mask_test.png)
 
 ### List of PL files
 
@@ -195,7 +205,7 @@ The game loads PL/SL files using a naming scheme that roughly matches the game's
 The following files are present on the disk, but not used by the game:
 | Filename    | Description                                                                                                                                                                                                                 |
 |-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PL_9MB.BIN  |  An alternative version of the Casinopolis sewers palette that is never applied, but it was originally supposed to be used by an object called MUD. The object would change Sonic's specular palette to make it less shiny. |
+| PL_9MB.BIN  |  An alternative version of the Casinopolis sewers palette that is never applied, but it was originally supposed to be used by an object called MUD. The object would gradually change character palettes to make them darker. |
 | PL_MRD.BIN  |  Possibly alternative Mystic Ruins Day palette                                                                                                                                                                              |
 | PL_MRE.BIN  |  Possibly alternative Mystic Ruins Evening palette                                                                                                                                                                          |
 | PL_MRN.BIN  |  Possibly alternative Mystic Ruins Night palette                                                                                                                                                                            |
