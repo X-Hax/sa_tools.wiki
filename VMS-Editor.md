@@ -16,7 +16,7 @@ This tool also has an [editor for Dreamcast VMI files](#vmi-editor), which may b
 | Filename             |  Description     | Relevant Editor |
 |----------------------|------------------|----------------|
 | `SONICADV_000` to `SONICADV_999`  | Events and challenges | [DLC Editor](https://github.com/X-Hax/sa_tools/wiki/DLC-Editor) |
-| `SONICADV_VM` | Chao Download Data/Chao Adventure | [Chao Editor](https://github.com/X-Hax/sa_tools/wiki/Chao-Editor) |
+| `SONICADV__VM` | Chao Download Data/Chao Adventure | [Chao Editor](https://github.com/X-Hax/sa_tools/wiki/Chao-Editor) |
 | `SONICADV_ALF`| Chao Garden Save | [Chao Editor](https://github.com/X-Hax/sa_tools/wiki/Chao-Editor) |
 | `SONICADV_H00` to `SONICADV_H07` | Upload Data | See below |
 
