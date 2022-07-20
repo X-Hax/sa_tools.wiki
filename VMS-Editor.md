@@ -47,4 +47,4 @@ A VMI file is required for the DLC to be compatible with the Dreamcast browser a
 - `Resource` cannot be longer than 8 characters.
 - `File Name` must be 12 characters.
 - `File Name` for DLCs must be `SONICADV_XXX`, where `XXX` is a 3-digit number.
-- `File Name` for other files must match the default name for the data type (see the table at the top of this page).
+- `File Name` for other files must match the default name for the data type (see [Supported Files](https://github.com/X-Hax/sa_tools/wiki/VMS-Editor#supported-files)).
