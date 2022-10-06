@@ -60,6 +60,8 @@ This tool lets you scan through a binary file to find different types of data in
 - The `Nodes` numberic box lets you set the minimum number of nodes to scan for in motions. Motions with less nodes will be discarded. Set the value to 0 to find all motions.
 - In `Find Model` mode, the scanner will scan for models similar to the input model. At the moment only Basic and Basic+ models are supported.
 
+See [Data Locations](#data-locations) on how to find data in binary files.
+
 ## Label Tool
 This tool lets you import and export labels embedded into SAModel files using external `.salabel` files.
 ![LabelTool](https://github.com/sonicretro/sa_tools/wiki/images/DataToolbox/label.png)
