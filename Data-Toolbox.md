@@ -45,7 +45,7 @@ This tool lets you extract data from SA2/SA2B *MDL and *MTN files.
 ![SplitMDL](https://github.com/sonicretro/sa_tools/wiki/images/DataToolbox/splitmdl.png)
 
 ## Scanner
-This tool lets you scan through a binary file to find different types of data in them.
+This tool lets you scan through a binary file to find different types of data in it.
 
 ![Scanner](https://github.com/sonicretro/sa_tools/wiki/images/DataToolbox/scanner.png)
 
@@ -152,7 +152,7 @@ All binaries except `1ST_READ.BIN` are PRS compressed. The following stage files
 | SBOARD    | C900000  | Sand Hill                               |
 | SHOOTING  | C900000  | Sky Chase                               |
 | EV....    | CB80000  | Cutscenes                               |
-| A\_MOT    | CC00000  | Amy’s animations                        |
+| A\_MOT    | CC00000  | AmyÂ’s animations                        |
 | B\_MOT    | CC00000  | Big's animations                        |
 | E\_MOT    | CC00000  | Gamma's animations                      |
 | K\_MOT    | CC00000  | Knuckles' animations                    |
