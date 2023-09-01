@@ -1,5 +1,5 @@
-VMS Editor is a tool that can read and/or modify the data in various VMS files used by the Dreamcast version of Sonic Adventure. These files are usually created on the VMU by the game itself or downloaded from the official website using the Dreamcast browser. 
-This tool also has an [editor for Dreamcast VMI files](#vmi-editor), which may be required for importing VMS files in emulators or downloading them using the Dreamcast browser.
+VMS Editor is a tool that can read and modify the data in various VMS files used by the Dreamcast version of Sonic Adventure. These files are usually created on the VMU by the game itself or downloaded from the official website using the Dreamcast browser. 
+This tool also has an [editor for Dreamcast VMI files](#vmi-editor), which is required for importing VMS files in some emulators or downloading them using the Dreamcast browser.
 
 # Table of Contents
 - [Supported Files](#supported-files)
