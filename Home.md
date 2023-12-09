@@ -16,7 +16,7 @@ If you're looking to do things a little more manually (or work with the Dreamcas
 Below you'll find links to additional resources to help get started with modding.
 - [The SADX Hacking Guide](https://github.com/kellsnc/sadx-modding-guide/wiki)
 - [The SA2 Hacking Guide](https://github.com/X-Hax/SA2BModdingGuide/wiki)
-- [Justin113D's BlenderSASupport Addon](https://github.com/Justin113D/BlenderSASupport)
+- [Sonic Adventure Blender Addon](https://x-hax.github.io/SonicAdventureBlenderIO/)
 - [Video Guide for SA2 Character Modding](https://www.youtube.com/watch?v=cjyFdoDES90)
 
 ***
