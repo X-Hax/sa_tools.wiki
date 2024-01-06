@@ -30,11 +30,11 @@ Use the control on the left to navigate the texture list. The buttons at the bot
 
 `Size` is used to view texture width and height. For textures in PVMX archives, you can override texture dimensions. This is commonly used to store the original dimensions of a non-HD UI texture when making an HD version of it to avoid stretching issues ingame. `Actual Size` will display the texture's current (HD) dimensions.
 
-`Data Format` is the way the texture is stored. It depends on the texture format, whether the texture is square or rectangular, and whether it is compressed or not.
+`Data Format` is the way the texture is represented in binary. It depends on the texture format, whether the texture is square or rectangular, and whether it is compressed or not.
 
-`Pixel Format` is the way and order in which the colors are stored the texture's image. Available pixel formats depend on the texture format.
+`Pixel Format` is the way and order in which the colors are stored the texture's binary data. Available pixel formats depend on the texture format.
 
-`Surface Flags` (SA2 only) are additional flags picked up by the game's renderer.
+`Surface Flags` (SA2 PC only) are additional flags picked up by the game's renderer.
 
 **Texture preview**
 
