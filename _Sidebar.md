@@ -8,6 +8,7 @@
 - [SALVL](SALVL)
 - [Data Toolbox](Data-Toolbox)
 - [PL Tool](PL-Tool)
+- [Texture Editor](Texture-Editor)
 - [VMS Editor](VMS-Editor)
   - [Supported Files](VMS-Editor#supported-files)
   - [Chao Editor](Chao-Editor)
