@@ -34,13 +34,15 @@ Right click the selected files and click "Extract objects", then choose an outpu
 
 **Extracting GDI files**
 
-If your game is in the GDI format, you can use GDI2Data to extract files from it. Extract the GDI2Data archive to any folder, copy the game's GDI file to the same folder (including all BIN and RAW files that come with the GDI file) and double click GDI2Data.bat. A command line window will open. When it says "DONE! FamilyGuy 2009", check if the `data` folder contains extracted files. If the files extracted successfully, you can proceed to the next section.
+If your game is in the GDI format, you can use GDI2Data to extract files from it. 
+
+[Gdi2Data.zip](https://github.com/X-Hax/sa_tools/files/13927174/Gdi2Data.zip)
+
+Extract the GDI2Data archive to any folder, copy the game's GDI file to the same folder (including all BIN and RAW files that come with the GDI file) and double click GDI2Data.bat. A command line window will open. When it says "DONE! FamilyGuy 2009", check if the `data` folder contains extracted files. If the files extracted successfully, you can proceed to the next section.
 
 ![image](https://github.com/X-Hax/sa_tools/assets/23312549/0f06c607-8db0-467b-a8f2-5002c98ffede)
 ![image](https://github.com/X-Hax/sa_tools/assets/23312549/95d2e8f2-2fa0-4e62-b880-2516a98b867c)
 ![image](https://github.com/X-Hax/sa_tools/assets/23312549/6be40614-a163-49c8-9329-f407a1206d6b)
-
-[Gdi2Data.zip](https://github.com/X-Hax/sa_tools/files/13927174/Gdi2Data.zip)
 
 ### Extracting Gamecube games
 
