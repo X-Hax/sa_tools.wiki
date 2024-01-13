@@ -21,4 +21,4 @@
 - [System Requirements](System-Requirements)
 - [3D Editor Controls](3D-Editor-Controls)
 - [Using Command Line Tools](Using-Command-Line-Tools)
-- [Exporting Assets](Exporting-Assets)
+- [Ripping Assets](Ripping-Assets)
