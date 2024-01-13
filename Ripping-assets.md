@@ -45,6 +45,7 @@ If your game is in the GDI format, you can use GDI2Data to extract files from it
 ### Extracting Gamecube games
 
 The easiest way to extract Gamecube games is with the Dolphin Gamecube emulator. Right click the game and select Properties. Go to the Filesystem tab, right click the "Disc" text and select "Extract entire disc". Choose an output folder. Now you can proceed to the next section.
+
 ![image](https://github.com/X-Hax/sa_tools/assets/23312549/96ad849a-f04f-4fb4-8fde-f3d3e4832e88)
 
 ## Creating a project with SA Tools Hub
