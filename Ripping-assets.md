@@ -69,7 +69,7 @@ When the project .sap file is opened in SA Tools Hub, you can use the icons on t
 
 ![image](https://github.com/X-Hax/sa_tools/assets/23312549/b67c995b-cdb5-46f8-bd6a-eb257a5d1f8a)
 
-When you open the .sap file in these editors, they run in Project Mode, which auto-loads additional data such as textures, level objects etc. and lets you pick assets from a list instead of browsing through files. Although you can open individual level files (.sa*lvl) in SALVL and model files (.sa*mdl) files in SAMDL, using the editors in Project Mode is recommended for ease of use.
+When you open the .sap file in these editors, they run in Project Mode, which auto-loads additional data such as textures, level objects etc. and lets you pick assets from a list instead of browsing through files. Although you can open individual level files (`.sa*lvl`) in SALVL and model files (`.sa*mdl`) files in SAMDL, using the editors in Project Mode is recommended for ease of use.
 
 ![image](https://github.com/X-Hax/sa_tools/assets/23312549/37c01a93-2ead-4418-851b-39f103dcae96)
 ![image](https://github.com/X-Hax/sa_tools/assets/23312549/0a60e369-d48f-4491-8d4e-921e4111c2e3)
@@ -86,4 +86,4 @@ Sounds from the original game are not included in the project. SADXSndSharp can 
 
 Levels, models and animations can be imported into Blender using the [SAIO Blender Addon](https://github.com/X-Hax/SonicAdventureBlenderIO).
 
-**The import and export functionality in SAMDL and SALVL is unreliable. The SAIO addon is recommended for import and export from/to .sa*mdl and .sa*lvl files.**
+**The import and export functionality in SAMDL and SALVL is unreliable. The SAIO addon is recommended for import and export from/to `.sa*mdl` and `.sa*lvl` files.**
