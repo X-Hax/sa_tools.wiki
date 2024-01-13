@@ -61,7 +61,7 @@ Select the base game and the platform, then pick the template.
 
 ![image](https://github.com/X-Hax/sa_tools/assets/23312549/471434e1-2c0d-4ac4-944d-728fbc31ab10)
 
-If you haven't created rips of this specific version of the game, SA Tools Hub will ask for the game's location. Point it to the location of `1ST_READ.BIN` (Dreamcast games) or `Main.dol` (Gamecube games, located in the `sys` folder) extracted earlier, `sonic.exe` (SADX PC) or `sonic2app.exe` (SA2 PC). If the game version is correct, the "Create Project" button will be enabled. Click it and specify the location of the project file. Once the project is created, the ripped data will be in the project folder, in the subfolder with the same name as the project.
+If you haven't created rips of this specific version of the game before, SA Tools Hub will ask for the game's location. Point it to the location of `1ST_READ.BIN` (Dreamcast games) or `Main.dol` (Gamecube games, located in the `sys` folder) extracted earlier, `sonic.exe` (SADX PC) or `sonic2app.exe` (SA2 PC). If the game version is correct, the "Create Project" button will be enabled. Click it and specify the location of the project file. Once the project is created, the ripped data will be in the project folder, in the subfolder with the same name as the project.
 
 ## Viewing assets in SA Tools
 
