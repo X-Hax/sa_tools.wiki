@@ -34,7 +34,7 @@ Right click the selected files and click "Extract objects", then choose an outpu
 
 **Extracting GDI files**
 
-If your game is in the GDI format, you can use GDI2Data to extract files from it. 
+There are several different GDI formats, some of which require additional conversion before they can be processed by other software. The best supported dumps are TOSEC dumps, which contain a GDI file and files `track01.bin`, `track02.raw` (or `track02.bin`) and `track03.bin`. If your game is in the this format, you can use GDI2Data to extract files from it. If your BIN files are named differently, find a different dump.
 
 [Gdi2Data.zip](https://github.com/X-Hax/sa_tools/files/13927174/Gdi2Data.zip)
 
