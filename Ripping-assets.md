@@ -3,7 +3,7 @@ This guide explains how to use the SA Tools to extract assets from different ver
 To get started, you need an image of the game you want to rip. Dreamcast games usually come in GDI and CDI formats, Gamecube games can be ISO or GCM. For PC, an installed copy of the game is fine.
 
 ## Supported games
-There are many different builds and regional revisions of the games. At the moment the tools support only specific versions of the games. Also, for each game we have a "main" version which has the most assets mapped out, and additional templates for other versions which are used for research purposes. If you're looking to get the most complete asset rip of SA1/DX or SA2/B, you need the to get the "main" version of the game as follows:
+There are many different builds and regional revisions of the games. At the moment the tools support only specific versions of the games. Also, for each game we have a "main" version which has the most assets mapped out, and additional templates for other versions which are used for research purposes. If you're looking to get the most complete asset rip of SA1/DX or SA2/B, you need to get the "main" version of the game as follows:
 
 **Sonic Adventure / Sonic Adventure DX**
 - Dreamcast: US, version 1.005 (animated title screen). Japanese, European (PAL), International, Limited, Taikenban and other versions are NOT supported. The US 1.004 version (static title screen) has a template but it's less complete than 1.005. We also have a research template for the Autodemo prototype.
