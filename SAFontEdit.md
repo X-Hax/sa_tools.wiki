@@ -3,7 +3,7 @@
 SA Font Editor is an editor and import/export tool for font files in various versions of Sonic Adventure/DX and Sonic Adventure 2/Battle/PC.
 ## Supported files
 
-| **Filename** | **Games** | **Format** | **Character map** | **Location** | **Notes** |
+| **Filename** | **Games** | **Data Format** | **Character map** | **Location** | **Notes** |
 |---|---|---|---|---|---|
 | EFMSGFONT_ASCII24E.BIN | SA1 DC, SA2 DC, SADX GC, SA2B GC, SADX PC (2004) | Simple 1bpp | ASCII 1252 (Trimmed) | SA1 DC: Inside 1ST_READ.BIN (exported by SA Tools Hub to the Misc folder); SADX: In the game's main data folder (GC) or the system folder (PC); SA2 DC: in the SONIC2 folder. | 'Impress' font used for English strings." |
 | EFMSGFONT_ASCII24S.BIN | SA1 DC, SA2 DC, SADX GC, SA2B GC,SADX PC (2004) | Simple 1bpp | ASCII 1252 (Trimmed) | See above | 'Comic Sans' font used for strings in European languages other than English (SA1) and English+other languages (SA2)." |
