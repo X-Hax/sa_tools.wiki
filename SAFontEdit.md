@@ -58,7 +58,7 @@ The glyph box lets you view and edit font bitmaps. Use the left mouse button to 
 The "Search" box on the top right lets you search characters by ID or the actual character (if the correct character map is loaded).
 
 
-The "Import PNG" and "Export PNG" buttons let you import and export current character image as PNG files.
+The "Import PNG" and "Export PNG" buttons let you import and export the current character image as a PNG file.
 
 
 ## Import and export
