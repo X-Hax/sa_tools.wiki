@@ -15,8 +15,8 @@ Font files in different versions of SA1 and SA2 come in various formats and thei
 | EFMSGFONT_ASCII24E.BIN | SA2 PC | Simple 32bpp | ANSI 1252 (Trimmed) | `resource\gd_PC` | Contains characters for English. |
 | EFMSGFONT_ASCII24S.BIN | SA2 PC | Simple 32bpp | ANSI 1252 (Trimmed) | `resource\gd_PC` | 'Comic Sans' font used for strings in European languages other than English (SA1) and English+other languages (SA2).|
 | EFMSGFONT_KANJI24.BIN | SA2 PC | Simple 32bpp | Kanji Font (Old) | `resource\gd_PC` | Font for Japanese Kanji. |
-| SOC_fontdata0.BIN | SADX X360 | Simple 32bpp | Kanji Font (SOC) | The game's system folder | Replacement for the 2004 version's FONTDATA0 file but in a plain format. |
-| SOC_fontdata1.BIN | SADX X360 | Simple 32bpp | ANSI (1252) | The game's system folder | Replacement for the 2004 version's FONTDATA1 file but in a plain format. |
+| SOC_fontdata0.BIN | SADX X360 | Simple 32bpp | Kanji Font (SOC) | The game's system folder | Replacement for the 2004 version's FONTDATA0 file but in a simple format. |
+| SOC_fontdata1.BIN | SADX X360 | Simple 32bpp | ANSI (1252) | The game's system folder | Replacement for the 2004 version's FONTDATA1 file but in a simple format. |
 
 
 ## Data formats
