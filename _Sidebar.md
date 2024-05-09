@@ -9,6 +9,7 @@
 - [Data Toolbox](Data-Toolbox)
 - [PL Tool](PL-Tool)
 - [Texture Editor](Texture-Editor)
+- [SAFontEdit](SAFontEdit)
 - [VMS Editor](VMS-Editor)
   - [Supported Files](VMS-Editor#supported-files)
   - [Chao Editor](Chao-Editor)
