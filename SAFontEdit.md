@@ -20,12 +20,16 @@ Font files in different versions of SA1 and SA2 come in various formats and thei
 
 
 ## Data formats
-There are three main formats for binary font files in SADX and SA2. There are also DDS textures containing font graphics, which the editor doesn't cover.
+There are three main formats for binary font files in SADX and SA2.
+
 ![image](https://github.com/X-Hax/sa_tools/assets/23312549/6176ecf4-4bff-426d-9d27-17402b3d71e7)
 
 1) Simple 1 bit per pixel: these contain bitmap data with 8 pixels packed into a single byte. There is no color or alpha information, so every pixel is either completely opaque or completely transparent. This format is used by Dreamcast and Gamecube versions of SA1 and SA2/B. `EFMSGFONT` files are in this format in all games except SA2 PC.
 2) FONTDATA (2004) format: these contain 1-bit bitmap data along with character IDs and miscellaneous data. These are called `FONTDATA0.BIN` and `FONTDATA1.BIN` and are only used in the 2004 PC port of SADX. Note that `SOC_fontdata` files in SADX X360 are not in this format despite containing "fontdata" in their names.
 3) Simple 32 bit per pixel: these also contain bitmap data, but each pixel occupies 4 bytes. There is full color and alpha information. These are used by `SOC_fontdata` files in SADX X360 and `EFMSGFONT` files in SA2 PC.
+
+
+There are also DDS textures containing font graphics, which this editor doesn't cover. You can edit such fonts with any image editor that supports DDS formats.
 
 
 ## Character maps
