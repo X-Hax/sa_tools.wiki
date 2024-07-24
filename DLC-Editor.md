@@ -74,7 +74,7 @@ This editor lets you change the item table.
 
 `Change Level` - Teleport the character to a different level when the object is triggered.
 
-`Collectible` - Make the object collectible.
+`Collectible` - Make the object collectible. You can have up to 255 collectible objects.
 
 `Timer` - Use the object to count the time and keep track of how many items have been collected. The timer works everywhere and does not reset if you go to another area, including different Acts of a stage, a different Action Stage or a different Adventure Field.
 
@@ -146,7 +146,7 @@ ScaleZ=10
 ObjectType=TYPE_MODEL // Kind of object. Can be TYPE_MODEL (3D model), TYPE_SPRITE (flat model), TYPE_INVISIBLE (no geometry).
 Flags=FLAG_MESSAGE, FLAG_WARP // Object flags.
 MessageID=3 // ID of text string to display when you touch the object.
-CollectibleID=1 // IDs for collectible objects. Each collectible needs to have a different ID that ranges from 1 to the total number of objects.
+CollectibleID=1 // IDs for collectible objects. Each collectible needs to have a different ID that ranges from 1 to the total number of objects (up to 255).
 TriggerRadius=20 // Distance required to trigger the object's action.
 TextureID=1 // Force the model's material to a specific texture ID, useful for billboards but can work with 3D models too.
 WarpLevelOrSoundbank=35 // Level ID to warp to or soundbank ID to play the sound when the object is triggered.
