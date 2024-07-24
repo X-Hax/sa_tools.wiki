@@ -76,11 +76,12 @@ This editor lets you change the item table.
 
 `Collectible` - Make the object collectible.
 
-`Timer` - Use the object to count the time and keep track of how many items have been collected.
+`Timer` - Use the object to count the time and keep track of how many items have been collected. The timer works everywhere and does not reset if you go to another area, including different Acts of a stage, a different Action Stage or a different Adventure Field.
 
 `Challenge Start` - Use the object to start the timer.
 
 #### Notes and Tips
+- You can use SALVL to get coordinates and rotation for your objects. Use any SET file or Sonic's start position as a placeholder. Alternatively, you could use the [Debug Mode mod](https://gitlab.com/PiKeyAr/sadx-debug-mode/) to retrieve the player's coordinates ingame and use them for your objects.
 - An object cannot have both `Play Sound` and `Change Level` flags at the same time.
 - The `Texture` field sets texture ID on the sprite or the first material of the model.
 - For `Timer` objects, the `ID/Time/Total` field stores the number of objects to collect.
