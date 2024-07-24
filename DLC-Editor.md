@@ -66,7 +66,7 @@ This editor lets you change the item table.
 #### Object Flags
 `Solid` - Enable collision.
 
-`Play Sound` - Play a sound when the object is triggered.
+`Play Sound` - Play a sound when the object is triggered. The sounds are restricted to currently loaded soundbanks which depend on where you are in the game. You can also play ADX music from the disc.
 
 `Show Message` - Show a message when the object is triggered.
 
