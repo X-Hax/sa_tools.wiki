@@ -6,6 +6,7 @@ This tool lets you edit and create your own downloadable content for Sonic Adven
     - [Main Tab](#main-tab)
     - [Messages Tab](#messages-tab)
     - [Textures Tab](#textures-tab)
+    - [Model Tab](#model-tab)
     - [Sound Tab](#sound-tab)
     - [Importing and Exporting](#import-and-export)
   - [Additional Notes](#additional-notes)
@@ -116,6 +117,15 @@ Text strings must be 64 characters long or less. Japanese strings must be 32 cha
 The tool can import PVM files created with Texture Editor or ArchiveTool. 
 - To save space, use as few textures as possible and compress them using the VQ4 PVR format. You can save textures in this format using the PVR plugin for Photoshop.
 - You can also squish rectangular textures into squares for use with rectangular banners. Use the `Rectangle` checkbox to preview them in stretched mode.
+
+### Model Tab 
+![Model tab](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_model.png)
+
+The DLC can store a single Ninja Basic model. You can add a model in SAModel's .sa1mdl format using the `Load...` button, or import a model from another DLC's extracted data (PRS or BIN file) using the `Import Binary...` button. The tool manages model data automatically. If you use a model in .sa1mdl format, you don't need to create a PRS file.
+
+You can also export the model in .sa1mdl format using the `Save...` button or export binary model data as BIN or PRS using the `Export Binary` button.
+
+- To save space, make your model as low poly as possible. Reduce the number of materials, vertices, meshsets etc. You can see the amount of data occupied by the model at the bottom of the Model tab.
  
 ### Sound Tab 
 ![Sound tab](https://github.com/sonicretro/sa_tools/wiki/images/DLCTool/dlc_sound.png)
