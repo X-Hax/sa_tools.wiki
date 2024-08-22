@@ -7,11 +7,11 @@ Font files in different versions of SA1 and SA2 come in various formats and thei
 
 | **Filename** | **Games** | **Data Format** | **Character map** | **Location** | **Notes** |
 |---|---|---|---|---|---|
-| EFMSGFONT_ASCII24E.BIN | SA1 DC, SA2 DC, SADX GC, SA2B GC, SADX PC (2004) | Simple 1bpp | ANSI 1252 (Trimmed) | SA1 DC: inside `1ST_READ.BIN` (exported by SA Tools Hub to the Misc folder); SADX: In the game's main data folder (GC) or the `system` folder (PC); SA2 DC: in the `SONIC2` folder. | 'Impress' font used for English strings.|
-| EFMSGFONT_ASCII24S.BIN | SA1 DC, SA2 DC, SADX GC, SA2B GC,SADX PC (2004) | Simple 1bpp | ANSI 1252 (Trimmed) | See above | 'Comic Sans' font used for strings in European languages other than English (SA1) and English+other languages (SA2).|
-| EFMSGFONT_KANJI24.BIN | SA1 DC, SA2 DC, SADX GC, SA2B GC, SADX PC (2004) | Simple 1bpp | Kanji Font (Old) | See above | Font for Japanese Kanji. |
-| FONTDATA0.BIN | SADX PC (2004) | FONTDATA | SHIFT-JIS (50220) for US/JP/EU versions, Unicode (1200) for the Korean version.| The game's `system` folder | Contains Japanese SHIFT-JIS and English ASCII. The Korean version has multiple parts of the Unicode Basic Multilingual Plane. |
-| FONTDATA1.BIN | SADX PC (2004) | FONTDATA | ANSI (1252) | The game's `system` folder | Contains characters for the font used for languages other than English and Japanese. |
+| EFMSGFONT_ASCII24E.BIN | SA1 DC, SA2 DC, SADX GC, SA2B GC, SADX PC (2004) | Simple 1bpp | ANSI 1252 (Trimmed) | SA1 DC: inside `1ST_READ.BIN` (exported by SA Tools Hub to the Misc folder); SADX: In the game's main data folder (GC) or the `system` folder (PC); SA2 DC: in the `SONIC2` folder. | 'Impress' font used for English strings. In SADX PC (2004), this file is only used for Chao menus.|
+| EFMSGFONT_ASCII24S.BIN | SA1 DC, SA2 DC, SADX GC, SA2B GC,SADX PC (2004) | Simple 1bpp | ANSI 1252 (Trimmed) | See above | 'Comic Sans' font used for strings in European languages other than English (SA1) and English+other languages (SA2). In SADX PC (2004), this file is only used for Chao menus.|
+| EFMSGFONT_KANJI24.BIN | SA1 DC, SA2 DC, SADX GC, SA2B GC, SADX PC (2004) | Simple 1bpp | Kanji Font (Old) | See above | Font for Japanese Kanji. In SADX PC (2004), this file is only used for Chao menus.|
+| FONTDATA0.BIN | SADX PC (2004) | FONTDATA | SHIFT-JIS (50220) for US/JP/EU versions, Unicode (1200) for the Korean version.| The game's `system` folder | Main font file for SADX PC (2004). Contains Japanese SHIFT-JIS and English ASCII. The Korean version has multiple parts of the Unicode Basic Multilingual Plane. |
+| FONTDATA1.BIN | SADX PC (2004) | FONTDATA | ANSI (1252) | The game's `system` folder | Main font file for SADX PC (2004). Contains characters for the font used for languages other than English and Japanese. |
 | EFMSGFONT_ASCII24E.BIN | SA2 PC | Simple 32bpp | ANSI 1252 (Trimmed) | `resource\gd_PC` | Contains characters for English. |
 | EFMSGFONT_ASCII24S.BIN | SA2 PC | Simple 32bpp | ANSI 1252 (Trimmed) | `resource\gd_PC` | 'Comic Sans' font used for strings in European languages other than English (SA1) and English+other languages (SA2).|
 | EFMSGFONT_KANJI24.BIN | SA2 PC | Simple 32bpp | Kanji Font (Old) | `resource\gd_PC` | Font for Japanese Kanji. |
