@@ -78,7 +78,7 @@ Material flags influence palette selection in the following ways:
 
 Note that only the first mesh's material in the model affects specular palette selection, and all other meshes follow it regardless of whether they have "ignore specular" or not. Specular palette selection is consistent within a single model, but if the model has child or sibling models those are processed separately unlike the light type. So it is possible to have a model (e.g. Tails) that has child models with a different specular palette (Tails' shoes). They would still use the same diffuse palette, however, as they would have the same light type as the parent model.
 
-Sometimes the game forcibly adds or removes the "ignore specular" flag or sets the a specific light type when rendering certain models. If you want to change palette selection in these cases, you would need to change/disable the code doing that, or use Lantern API to register those models' materials for arbitrary palette selection.
+Sometimes the game forcibly adds or removes the "ignore specular" flag or sets a specific light type when rendering certain models. If you want to change palette selection in these cases, you would need to change/disable the code doing that, or use Lantern API to register those models' materials for arbitrary palette selection.
 
 **3. White diffuse**
 
