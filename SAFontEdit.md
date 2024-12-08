@@ -27,7 +27,7 @@ There are three main formats for binary font files in SADX and SA2.
 
 1) Simple 1 bit per pixel: these contain bitmap data with 8 pixels packed into a single byte. There is no color or alpha information, so every pixel is either completely opaque or completely transparent. This format is used by Dreamcast and Gamecube versions of SA1/DX and SA2/B. `EFMSGFONT` files are in this format in all games except SA2 PC.
 2) FONTDATA (2004) format: these contain 1-bit bitmap data along with character IDs and miscellaneous data. These are called `FONTDATA0.BIN` and `FONTDATA1.BIN` and are only used in the 2004 PC port of SADX. Note that `SOC_fontdata` files in SADX X360 are not in this format despite containing "fontdata" in their names.
-3) Simple 32 bit per pixel: these also contain bitmap data, but each pixel occupies 4 bytes. There is full color and alpha information. These are used by `SOC_fontdata` files in SADX X360 and `EFMSGFONT` files in SA2 PC.
+3) Simple 32 bit per pixel: in bitmap data in these files, each pixel occupies 4 bytes. There is full color and alpha information. These are used by `SOC_fontdata` files in SADX X360 and `EFMSGFONT` files in SA2 PC.
 
 
 There are also DDS textures containing font graphics, which this editor doesn't cover. You can edit such fonts with any image editor that supports DDS formats.
@@ -35,9 +35,9 @@ There are also DDS textures containing font graphics, which this editor doesn't 
 
 ## Character maps
 
-In principle, only the data format is necessary for the editor to be able to open and save the file properly. However, by setting the correct character map you can navigate the file more easily.
+In principle, only the data format is necessary for the editor to be able to open and save the file properly. However, by setting the correct character map you can navigate the file more easily. You can also specify a custom character map by loading a text file containing the characters, or by specifying the codepage for the language you need (e.g. for translation mods).
 
-![image](https://github.com/X-Hax/sa_tools/assets/23312549/a12f9d5c-7fcf-42fd-a94d-b1de03b0145e)
+![image](https://github.com/user-attachments/assets/9578fb13-f2ff-41e8-be9b-45c85b8712cb)
 
 ## Main window
 ![image](https://github.com/X-Hax/sa_tools/assets/23312549/1b014ba6-690c-4bfc-82e0-4875e478f03c)
